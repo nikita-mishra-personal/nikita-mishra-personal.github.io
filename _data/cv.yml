@@ -1,0 +1,135 @@
+# Content of the Experience page (/experience).
+#
+# The page is generated from the `sections` list below, top to bottom.
+# - A section with `entries:` is shown as a dated list. Each entry can have:
+#     role (required), org, dept, location, date, description (HTML allowed)
+#   Put the most recent entry first.
+# - A section with `groups:` is shown as labeled tags (used for skills and languages).
+# To add a new section, copy an existing one; no HTML/template changes are needed.
+#
+# Every fact here was checked against a public source; see SOURCES.md.
+
+sections:
+
+- title: Research Experience
+  icon: fas fa-flask
+  entries:
+  - role: Graduate Student Researcher
+    org: The University of Texas MD Anderson Cancer Center
+    dept: "Magnetic Resonance Systems Lab (PI: James Bankson)"
+    location: Houston, TX
+    date: Jul. 2024 &ndash; present
+  - role: Graduate Research Assistant
+    org: Stanford University
+    dept: "Magnetic Resonance Spectroscopy &amp; Imaging Lab (PI: Daniel Spielman)"
+    location: Stanford, CA
+    date: Jan. 2023 &ndash; Nov. 2024
+  - role: Brain Magnetic Resonance Spectroscopy Intern
+    org: Calico Life Sciences
+    location: South San Francisco, CA
+    date: Jun. 2023 &ndash; Sep. 2023
+  - role: Research Assistant
+    org: California State University, Los Angeles
+    dept: "Department of Computer Science, Computational Molecular Biology Lab (PI: Negin Forouzesh)"
+    location: Los Angeles, CA
+    date: Dec. 2020 &ndash; Jan. 2023
+    description: >-
+      Built a pipeline to analyze the binding free energy of SARS-CoV-2 and the human ACE2 receptor as the virus mutates.
+  - role: Research Assistant
+    org: California State University, Los Angeles
+    dept: "Department of Chemistry, Metal&ndash;Organic Framework Lab (PI: Yangyang Liu)"
+    location: Los Angeles, CA
+    date: Mar. 2020 &ndash; May 2022
+    description: >-
+      Explored metal&ndash;organic frameworks (MOFs) for biomedical applications, including drug delivery and mRNA protection.
+
+- title: Professional Experience
+  icon: fas fa-briefcase
+  entries:
+  - role: Healthcare Consultant (part-time)
+    org: Biotech Connection &ndash; Bay Area, Inc.
+    location: San Francisco, CA
+    date: Jan. 2023 &ndash; Jun. 2024
+  - role: Consultant
+    org: Stanford Health Care
+    location: Stanford, CA
+    date: Sep. 2022 &ndash; Jan. 2023
+  - role: Medical Scribe (part-time)
+    org: Pacific Nephrology
+    location: Los Angeles, CA
+    date: Aug. 2021 &ndash; May 2022
+    description: >-
+      Spoke primarily in Mandarin to serve diverse communities of patients alongside physicians.
+
+- title: Teaching &amp; University Roles
+  icon: fas fa-chalkboard-teacher
+  entries:
+  - role: Community Associate (part-time)
+    org: Stanford University
+    date: Sep. 2023 &ndash; Jun. 2024
+  - role: Course Administrator (part-time)
+    org: Stanford University
+    date: Sep. 2022 &ndash; Jun. 2024
+  - role: Teaching Assistant (part-time)
+    org: Stanford University
+    date: Sep. 2022 &ndash; Dec. 2022
+  - role: Student Mentor
+    org: Honors Academy, Early Entrance Program, California State University, Los Angeles
+
+- title: Leadership &amp; Service
+  icon: fas fa-hands-helping
+  entries:
+  - role: Volunteer
+    org: Engineers Without Borders USA
+    date: Jan. 2026 &ndash; present
+  - role: Web Developer, Application Manager, Head of Outreach &amp; Design
+    org: Sahaay Foundation
+    date: Apr. 2018 &ndash; present
+    description: >-
+      Maintains the website in Hindi and English and communicates with applicants for funding for this nonprofit,
+      which provides education to children from low-income families.
+  - role: Founder
+    org: "Your World, Our Future: Girls in STEM"
+    description: A nonprofit that aims to help girls in STEM.
+  - role: President and Treasurer
+    org: I-AM-PRE-MED Club, California State University, Los Angeles
+  - role: Member and Certified Peer Health Educator
+    org: Student Health Advisory Committee, California State University, Los Angeles
+    date: Dec. 2020 &ndash; May 2022
+
+- title: Clinical Volunteering
+  icon: fas fa-hand-holding-medical
+  entries:
+  - role: Dialysis Volunteer
+    org: Texas Children's Hospital
+    location: Houston, TX
+    date: Aug. 2024 &ndash; Jun. 2025
+  - role: Volunteer
+    org: Stanford Health Care
+    date: May 2023 &ndash; Jun. 2024
+  - role: Volunteer
+    org: Pacific Free Clinic, Stanford School of Medicine
+    date: Dec. 2022 &ndash; Jun. 2024
+  - role: Volunteer Counselor (Listener)
+    org: 7 Cups
+    date: Oct. 2020 &ndash; May 2021
+
+- title: Skills
+  icon: fas fa-tools
+  groups:
+  - label: Magnetic resonance
+    items: [MRI, NMR]
+  - label: Programming &amp; computing
+    items: [Python, R, MATLAB, Java, Bash, High-Performance Computing (HPC), Anaconda, Web Development]
+  - label: Molecular modeling
+    items: [AmberMD]
+  - label: Chemistry
+    items: [Inorganic Synthesis, Inorganic Materials]
+
+- title: Languages
+  icon: fas fa-language
+  groups:
+  - label: Native or bilingual
+    items: [English, Hindi]
+  - label: Full professional proficiency
+    items: [Mandarin Chinese]

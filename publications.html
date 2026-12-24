@@ -2,6 +2,7 @@
 layout: default
 title : Publications
 navbar_title: Publications
+description: Journal articles, book chapters, conference abstracts, and posters by Nikita Mishra.
 body_attr: >-
   data-spy="scroll" data-target="#navbar-year" data-offset="100"
 ---
@@ -10,9 +11,17 @@ body_attr: >-
 
 <div class="row">
     <div class="col-12 col-lg-10">
+        <h1 class="h2 pt-4">Publications</h1>
+        <p class="text-muted mb-0">
+            Journal articles, book chapters, conference abstracts, and posters, newest first.
+            My name is shown in <strong>bold</strong>.
+            {%- if site.data.profile.orcid and site.data.profile.orcid != "" %}
+            An up-to-date list is also on <a href="https://orcid.org/{{ site.data.profile.orcid }}" target="_blank" rel="noopener">ORCID</a>.
+            {%- endif %}
+        </p>
         {% for year in pubs_by_year %}
         {% assign num_papers = year.items | size %}
-        <h2 class="pt-4" id="year-{{ year.name }}">{{ year.name }}</h2>
+        <h2 class="h3 pt-4" id="year-{{ year.name }}">{{ year.name }}</h2>
         <div class="my-0 p-0 bg-white shadow-sm rounded-xl">
             {% for item in year.items %}
                 {% include widgets/publication_item.html item=item hide_bottom_border=forloop.last first=forloop.first last=forloop.last %}

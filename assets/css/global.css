@@ -150,3 +150,30 @@ div.lazy {
         transition: none;
     }
 }
+
+/* ---- Site-specific additions (Nikita Mishra) ---- */
+.badge-pub-type {
+    font-weight: 400;
+    color: #495057;
+    background-color: #eef1f5;
+    border: 1px solid #dde2e8;
+}
+
+.badge-skill {
+    font-weight: 400;
+    font-size: 85%;
+    color: #343a40;
+    background-color: #f1f3f5;
+    border: 1px solid #e1e5ea;
+}
+
+.entry-icon {
+    width: 18px;
+    text-align: center;
+}
+
+@media (min-width: 576px) {
+    .no-break-sm {
+        white-space: nowrap;
+    }
+}

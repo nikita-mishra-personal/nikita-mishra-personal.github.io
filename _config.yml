@@ -1,41 +1,49 @@
-# Welcome to Jekyll!
+# Site-wide settings for Nikita Mishra's academic homepage.
 #
-# This config file is meant for settings that affect your whole blog, values
-# which you are expected to set up once and rarely edit after that. If you find
-# yourself editing this file very often, consider using Jekyll's data files
-# feature for the data you need to update frequently.
-#
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# 'bundle exec jekyll serve'. If you change this file, please restart the server process.
+# This file is read once when Jekyll starts. If you change it while
+# `bundle exec jekyll serve` is running, stop the server (Ctrl+C) and start it again.
+# Everyday content (bio, news, publications, CV entries) lives in `_data/`,
+# `_news/` and `_publications/` instead. See MAINTAINING.md.
 
-# Site settings
-# These are used to personalize your new site. If you look in the HTML files,
-# you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
-# You can create any custom variable you would like, and they will be accessible
-# in the templates via {{ site.myvariable }}.
-baseurl: "/academic-homepage" # the subpath of your site, e.g. /blog
+title: "Nikita Mishra"
+description: >-
+  Nikita Mishra is an MD/PhD student at Baylor College of Medicine and Rice University
+  (Bioengineering) whose research uses magnetic resonance imaging and spectroscopy
+  to understand biochemistry.
+
+# Deployment
+# - For a GitHub Pages user site (https://<username>.github.io) or a custom domain, keep baseurl empty.
+# - For a project site (https://<username>.github.io/<repo>), set baseurl to "/<repo>".
+# - Set `url` to the final address (no trailing slash) once you know it; it is used for
+#   canonical links and social-media previews.
+baseurl: ""
+url: ""
 
 # Build settings
 markdown: kramdown
+timezone: America/Chicago
 plugins:
   - jekyll-email-protect
 
-# Exclude from processing.
-# The following items will not be processed, by default. Create a custom list
-# to override the default setting.
-# exclude:
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
-
-# timezone: Asia/Shanghai
-
 collections:
-  - publications
-  - news
-  - showcase
-  - posts
+  publications:
+    output: false
+  news:
+    output: false
+  posts:
+    output: true
+
+# Files that should not be published as part of the site.
+exclude:
+  - README.md
+  - MAINTAINING.md
+  - SOURCES.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - .bundle/
+  - scripts/
+  # The blog is switched off for now. To turn it on, remove the next line,
+  # add a post to `_posts/`, and add a "Blog" entry to `_data/navigation.yml`.
+  - blog.html

@@ -1,81 +1,91 @@
+{%- assign profile = site.data.profile -%}
 <div class="row sticky-top" style="top: 80px">
     <div class="col">
         <div class="card border-0 shadow-sm bg-white">
             <div class="card-body px-4 pt-4 pb-3">
+                {% if profile.portrait_url %}
                 <div class="row">
                     <div class="col">
-                        {% if site.data.profile.portrait_url %}
-                        <!-- When the screen is wider than md, float the portrait on the right -->
-                        <div class="figure d-none d-md-block">
-                            <img 
-                                src="{{ site.data.profile.portrait_url | relative_url }}" 
-                                class="figure-img img-fluid" 
-                                data-toggle="tooltip" 
-                                data-placement="top" 
-                                title="{{ site.data.profile.portrait_caption }}">
+                        <!-- Wider than md: full portrait. Narrower: small round portrait. -->
+                        <div class="figure d-none d-md-block w-100">
+                            <img
+                                src="{{ profile.portrait_url | relative_url }}"
+                                class="figure-img img-fluid rounded w-100"
+                                alt="{{ profile.portrait_alt | default: profile.primary_name }}"
+                                {% if profile.portrait_caption and profile.portrait_caption != "" %}data-toggle="tooltip" data-placement="top" title="{{ profile.portrait_caption }}"{% endif %}>
                         </div>
                         <div class="mb-3 d-md-none text-center">
-                            <img src="{{ site.data.profile.portrait_url | relative_url }}" class="rounded-circle" style="max-width: 50%;" alt="Portrait">
+                            <img src="{{ profile.portrait_url | relative_url }}" class="rounded-circle" style="max-width: 50%;" alt="{{ profile.portrait_alt | default: profile.primary_name }}">
                         </div>
-                        {% endif %}
                     </div>
                 </div>
+                {% endif %}
+
                 <div class="row">
-                    <div class="col text-center h4">
-                        {{ site.data.profile.primary_name }}
+                    <div class="col text-center">
+                        <h1 class="h4 mb-0">{{ profile.primary_name }}{% if profile.secondary_name and profile.secondary_name != "" %} <small>{{ profile.secondary_name }}</small>{% endif %}</h1>
+                        {% if profile.pronouns and profile.pronouns != "" %}<div class="small text-muted">({{ profile.pronouns }})</div>{% endif %}
                     </div>
                 </div>
 
-                <div class="row small">
+                <div class="row small mt-2">
                     <div class="col text-center">
-                        {% for position in site.data.profile.positions %}
+                        {% for position in profile.positions %}
                         {{ position.name }}<br/>
                         {% endfor %}
                     </div>
                 </div>
 
-                <div class="row small">
+                {% if profile.email and profile.email != "" %}
+                <div class="row small mt-1">
                     <div class="col text-center">
-                        <a class="email-text" href="mailto:{{ site.data.profile.email | encode_email }}">
-                            {{ site.data.profile.email | replace: "@", "(at)" }}
+                        <a class="email-text" href="mailto:{{ profile.email | encode_email }}">
+                            {{ profile.email | replace: "@", "(at)" }}
                         </a>
                     </div>
                 </div>
+                {% endif %}
 
                 <div class="row pt-2">
-                    <div class="col text-center h4">
-                        {% if site.data.profile.gscholar %}
-                        {%- if site.data.profile.gscholar contains 'scholar.google' -%}
-                        {%- assign gscholar_url = site.data.profile.gscholar -%}
+                    <div class="col text-center h4 mb-0">
+                        {% if profile.gscholar and profile.gscholar != "" %}
+                        {%- if profile.gscholar contains 'scholar.google' -%}
+                        {%- assign gscholar_url = profile.gscholar -%}
                         {%- else -%}
-                        {%- assign gscholar_url = 'https://scholar.google.com/citations?user=' | append: site.data.profile.gscholar -%}
+                        {%- assign gscholar_url = 'https://scholar.google.com/citations?user=' | append: profile.gscholar -%}
                         {%- endif -%}
-                        <a class="px-1 no-break" target="_blank" href="{{ gscholar_url }}">
+                        <a class="px-1 no-break" target="_blank" rel="noopener" href="{{ gscholar_url }}" title="Google Scholar" aria-label="Google Scholar">
                             <i class="fab fa-google-scholar"></i>
                         </a>
                         {% endif %}
-                        
-                        {% if site.data.profile.github %}
-                        <a class="px-1 no-break" target="_blank" href="https://github.com/{{ site.data.profile.github }}">
-                            <i class="fab fa-github"></i>
+
+                        {% if profile.orcid and profile.orcid != "" %}
+                        <a class="px-1 no-break" target="_blank" rel="noopener" href="https://orcid.org/{{ profile.orcid }}" title="ORCID" aria-label="ORCID">
+                            <i class="fab fa-orcid"></i>
                         </a>
                         {% endif %}
 
-                        {% if site.data.profile.twitter %}
-                        <a class="px-1 no-break" target="_blank" href="https://twitter.com/{{ site.data.profile.twitter }}">
-                            <i class="fab fa-twitter"></i>
-                        </a>
-                        {% endif %}
-
-                        {% if site.data.profile.linkedin %}
-                        <a class="px-1 no-break" target="_blank" href="https://www.linkedin.com/in/{{ site.data.profile.linkedin }}">
+                        {% if profile.linkedin and profile.linkedin != "" %}
+                        <a class="px-1 no-break" target="_blank" rel="noopener" href="https://www.linkedin.com/in/{{ profile.linkedin }}/" title="LinkedIn" aria-label="LinkedIn">
                             <i class="fab fa-linkedin"></i>
                         </a>
                         {% endif %}
 
-                        {% if site.data.profile.orcid %}
-                        <a class="px-1 no-break" target="_blank" href="https://orcid.org/{{ site.data.profile.orcid }}">
-                            <i class="fab fa-orcid"></i>
+                        {% if profile.github and profile.github != "" %}
+                        <a class="px-1 no-break" target="_blank" rel="noopener" href="https://github.com/{{ profile.github }}" title="GitHub" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        {% endif %}
+
+                        {% if profile.twitter and profile.twitter != "" %}
+                        <a class="px-1 no-break" target="_blank" rel="noopener" href="https://twitter.com/{{ profile.twitter }}" title="X (Twitter)" aria-label="X (Twitter)">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+                        {% endif %}
+
+                        {% if profile.cv_link and profile.cv_link != "" %}
+                        <a class="px-1 no-break" target="_blank" rel="noopener" href="{{ profile.cv_link | relative_url }}" title="Curriculum Vitae" aria-label="Curriculum Vitae">
+                            <i class="fas fa-file-alt"></i>
                         </a>
                         {% endif %}
                     </div>

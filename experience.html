@@ -1,0 +1,61 @@
+---
+layout: default
+title: Experience
+navbar_title: Experience
+description: Research, professional, teaching, and service experience of Nikita Mishra.
+---
+{%- comment -%}
+This page is generated entirely from _data/cv.yml. Edit that file, not this one.
+{%- endcomment -%}
+
+<div class="row">
+    <div class="col-12 col-lg-10">
+        <h1 class="h2 pt-4">Experience</h1>
+        <p class="text-muted mb-0">
+            Education and honors are on the <a href="{{ '/' | relative_url }}">home page</a>;
+            papers and presentations are on the <a href="{{ '/publications' | relative_url }}">publications page</a>.
+        </p>
+
+        {% for section in site.data.cv.sections %}
+        {% assign section_id = section.title | slugify %}
+        <h2 class="h4 pt-4" id="{{ section_id }}">{% if section.icon %}<i class="{{ section.icon }} text-muted mr-1" aria-hidden="true"></i> {% endif %}{{ section.title }}</h2>
+        <div class="my-0 bg-white shadow-sm rounded-xl">
+            {% if section.entries %}
+            {% for entry in section.entries %}
+            <div class="p-3 {% unless forloop.last %}border-bottom border-gray{% endunless %}">
+                <div class="d-sm-flex">
+                    <div>
+                        <div class="font-weight-bold">{{ entry.role }}</div>
+                        {% if entry.org %}<div>{{ entry.org }}</div>{% endif %}
+                        {% if entry.dept %}<div class="small">{{ entry.dept }}</div>{% endif %}
+                    </div>
+                    <div class="ml-sm-auto pl-sm-3 text-sm-right small text-muted no-break-sm">
+                        {% if entry.date %}<div><em>{{ entry.date }}</em></div>{% endif %}
+                        {% if entry.location %}<div>{{ entry.location }}</div>{% endif %}
+                    </div>
+                </div>
+                {% if entry.description %}<div class="small mt-1">{{ entry.description }}</div>{% endif %}
+            </div>
+            {% endfor %}
+            {% elsif section.groups %}
+            <div class="p-3">
+                {% for group in section.groups %}
+                <div class="{% unless forloop.last %}mb-2{% endunless %}">
+                    <span class="small text-muted mr-1">{{ group.label }}:</span>
+                    {% for skill in group.items %}<span class="badge badge-skill mr-1 mb-1">{{ skill }}</span>{% endfor %}
+                </div>
+                {% endfor %}
+            </div>
+            {% endif %}
+        </div>
+        {% endfor %}
+    </div>
+
+    <div class="col-2 d-none d-lg-block">
+        <nav id="navbar-cv" class="nav nav-pills flex-column sticky-top" style="top: 80px" aria-label="Sections">
+            {% for section in site.data.cv.sections %}
+            <a class="nav-link d-block small" href="#{{ section.title | slugify }}">{{ section.title }}</a>
+            {% endfor %}
+        </nav>
+    </div>
+</div>

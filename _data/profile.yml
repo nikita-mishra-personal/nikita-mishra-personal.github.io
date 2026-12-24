@@ -1,58 +1,117 @@
-primary_name: "Your Name"
-secondary_name: ""
-navbar_name: "Your Name"
+# Profile: name, links, bio, and the Education / Experience / Honors card on the home page.
+# Edit this file to update the home page. Restart is NOT needed for `_data/` changes
+# (the dev server picks them up automatically).
+#
+# Every fact here was checked against a public source; see SOURCES.md.
+
+primary_name: "Nikita Mishra"
+secondary_name: ""          # e.g. a name in another script; shown small next to the name
+navbar_name: "Nikita Mishra"
+pronouns: "she/her"         # shown under the name; delete the line to hide it
 
 positions:
-- name: Title or Position
-- name: Affiliation Name
-  logo: /assets/images/badges/MIT_Social_circle.png  # Logo is optional
+- name: MD/PhD Student
+- name: Baylor College of Medicine &amp; Rice University
 
+# ---- Contact and profile links ---------------------------------------------
+# Leave a field empty ("") or comment it out to hide its icon.
+email: ""                   # TODO: add a public email address (left blank on purpose)
+cv_link: ""                 # e.g. /assets/files/Nikita_Mishra_CV.pdf after adding the PDF
+linkedin: nikita-mishra-08393a22a
+orcid: 0000-0002-6478-2772
+gscholar: ""                # TODO: add the Google Scholar user id (the part after user= in the profile URL)
+github: ""
+twitter: ""
 
-email: "your@email.com"
-# cv_link: link-to-your-cv-file
-gscholar: xFmQpf4AAAAJ  # This is an example, replace it with your own Google Scholar ID
-github: your_github_id
-twitter: your_twitter_id  # Do not include the '@' symbol
-# linkedin: your-linked-in-id
-# orcid: 0000-0000-0000-0000
+# ---- Portrait ----------------------------------------------------------------
+# Replace the file with a higher-resolution square-ish headshot (same name), or point
+# this at a new file in assets/images/photos/.
+portrait_url: /assets/images/photos/nikita-mishra.jpg
+portrait_alt: "Portrait of Nikita Mishra"
+portrait_caption: ""
 
+# ---- Bio (shown in the "About Me" card) -------------------------------------
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    A <a href="https://en.wikipedia.org/wiki/Bicolor_cat" target="_blank">bicolor cat</a> is a cat with white fur combined with fur of some other colour, for example solid black, tabby, or colourpointed.
+    I am an MD/PhD student at <a href="https://www.bcm.edu/" target="_blank" rel="noopener">Baylor College of Medicine</a>
+    and <a href="https://www.rice.edu/" target="_blank" rel="noopener">Rice University</a>, where I am pursuing a PhD in Bioengineering.
+    I am a graduate student researcher in the
+    <a href="https://www.mdanderson.org/research/departments-labs-institutes/labs/magnetic-resonance-systems.html" target="_blank" rel="noopener">Magnetic Resonance Systems Lab</a>
+    of Dr. James Bankson at The University of Texas MD Anderson Cancer Center.
+    My research interests lie in using magnetic resonance techniques, including imaging and spectroscopy, to understand biochemistry.
   </p>
   <p>
-    There are various patterns of a bicolour cat. These range from the Van-patterned (colour on the crown of the head 
-    and the tail only) to a solid colour with a throat locket or medallion. Bicolour coats are found in many cat breeds, 
-    as well as being common in domestic longhair and domestic shorthair cats.
+    I earned my M.S. in Bioengineering at <a href="https://bioengineering.stanford.edu/" target="_blank" rel="noopener">Stanford University</a>,
+    where I worked in Dr. Daniel Spielman's
+    <a href="https://med.stanford.edu/spielmangroup.html" target="_blank" rel="noopener">Magnetic Resonance Spectroscopy &amp; Imaging Lab</a>
+    and interned in brain magnetic resonance spectroscopy at Calico Life Sciences.
+    Before that, I entered California State University, Los Angeles through its Early Entrance Program and graduated
+    <i>summa cum laude</i> with a B.S. in Biochemistry and a minor in Bioinformatics &amp; Computational Biology.
+    At Cal State LA I built a computational pipeline to analyze the binding free energy of SARS-CoV-2 variants and the human ACE2 receptor
+    in Dr. Negin Forouzesh's
+    <a href="https://neginf0.wixsite.com/neginf/lab" target="_blank" rel="noopener">Computational Molecular Biology Lab</a>,
+    and explored metal&ndash;organic frameworks for biomedical applications, including drug delivery and mRNA protection, in Dr. Yangyang Liu's lab.
+  </p>
+  <p>
+    Outside the lab, I volunteer in clinical and community settings. Since 2018 I have served the Sahaay Foundation,
+    a nonprofit that provides education to children from low-income families, as its web developer, application manager,
+    and head of outreach &amp; design.
   </p>
 
-portrait_url: /assets/images/photos/portrait.jpg
-portrait_caption: >-
-  Photo by Manja Vitolic on Unsplash (this caption is optional, comment it out to disable).
-
+# ---- Home-page card: Education ----------------------------------------------
+# `logo` is optional for every entry. Put logo images in assets/images/logos/ and
+# reference them as /assets/images/logos/<file>. Without a logo, an icon is shown.
 education:
-- name: Massachusetts Institute of Technology
-  logo: /assets/images/badges/MIT_Social_circle.png
-  position: >- 
-    Department of Electrical Engineering and Computer Science <br/>
-    Ph.D. Student
-  date: Sep. 2024 - present
-- name: Peking University
-  logo: /assets/images/badges/PKU_red.png
-  position: B.S. in Computer Science
-  date: Sep. 2019 - Jul. 2021
+- name: Baylor College of Medicine
+  position: Doctor of Medicine (MD)
+  date: Jul. 2024 &ndash; present
+- name: Rice University
+  position: Doctor of Philosophy (PhD), Bioengineering
+  date: 2026 &ndash; present
+- name: Stanford University
+  position: M.S. in Bioengineering
+  date: Sep. 2022 &ndash; Jun. 2024
+- name: California State University, Los Angeles
+  position: >-
+    B.S. in Biochemistry, <i>summa cum laude</i><br/>
+    Minor in Bioinformatics &amp; Computational Biology
+  date: Aug. 2019 &ndash; May 2022
 
-# experience:
-# - name: Peking University
-#   logo: /assets/images/badges/PKU_red.png
-#   position: Research Intern
-#   date: Sep. 2019 - Jul. 2021
+# ---- Home-page card: Research experience (most recent first) ----------------
+# The full list, including professional roles, teaching and service, is in _data/cv.yml.
+experience:
+- name: UT MD Anderson Cancer Center
+  dept: "Magnetic Resonance Systems Lab (PI: James Bankson)"
+  position: Graduate Student Researcher
+  date: Jul. 2024 &ndash; present
+- name: Stanford University
+  dept: "Magnetic Resonance Spectroscopy &amp; Imaging Lab (PI: Daniel Spielman)"
+  position: Graduate Research Assistant
+  date: Jan. 2023 &ndash; Nov. 2024
+- name: Calico Life Sciences
+  position: Brain Magnetic Resonance Spectroscopy Intern
+  date: Jun. 2023 &ndash; Sep. 2023
+- name: California State University, Los Angeles
+  dept: "Computational Molecular Biology Lab (PI: Negin Forouzesh)"
+  position: Research Assistant
+  date: Dec. 2020 &ndash; Jan. 2023
+- name: California State University, Los Angeles
+  dept: "Metal&ndash;Organic Framework Lab (PI: Yangyang Liu)"
+  position: Research Assistant
+  date: Mar. 2020 &ndash; May 2022
 
+# ---- Home-page card: Honors & Awards (most recent first) --------------------
 awards:
-- name: Award Name 2
-  date: 2024
-- name: Award Name 1 
-  date: 2021
-- name: A quick brown fox jumps over the lazy dog and runs away award
-  date: 2021
+- name: First Place, Engineering &amp; Computer Science, 36th Annual CSU Student Research Competition
+  date: 2022
+- name: <i>Summa cum laude</i>, California State University, Los Angeles
+  date: 2022
+- name: Outstanding Oral Presentation Award, Cal State LA Student Symposium on Research, Scholarship, and Creative Activities
+  date: ""
+- name: >-
+    Scholarships at Cal State LA: Anthony J. Andreoli Endowed Scholarship, Edison Scholarship,
+    Elliott Barton Scholarship, John B. Willis Scholarship, and a scholarship from the Dermody Fund
+  date: ""
+- name: Dean's List, California State University, Los Angeles
+  date: ""

@@ -1,22 +1,18 @@
-"Your Name":
+# Author names used in `_publications/`.
+# The key is the name exactly as written in a publication's `authors:` list.
+#   bold: true  -> shown in bold (use for Nikita's own name variants)
+#   url:        -> makes the name a link (optional)
+#   name:       -> display text, if different from the key
+# Names without an entry here are simply shown as plain text.
+
+"Nikita Mishra":
   bold: true
 
-"Robert White":
-  url: https://www.google.com/?q=Robert+White
+"Nikita O. Mishra":
+  bold: true
 
-"Charles Green (MIT)":
-  name: Charles Green
-  url: https://www.google.com/?q=Charles+Green+MIT
+"Negin Forouzesh":
+  url: https://neginf0.wixsite.com/neginf
 
-"Charles Green (Stanford)":
-  name: Charles Green
-  url: https://www.google.com/?q=Charles+Green+Stanford
-
-"Garrett Harris":
-  url: https://www.google.com/?q=Garrett+Harris
-
-"James Wang":
-  url: https://www.google.com/?q=James+Wang
-
-"John Doe":
-  url: https://www.google.com/?q=John+Doe
+"James A. Bankson":
+  url: https://faculty.mdanderson.org/profiles/james_a_bankson.html
