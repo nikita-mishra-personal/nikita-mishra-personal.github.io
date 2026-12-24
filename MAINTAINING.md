@@ -42,7 +42,8 @@ links:
 # optional:
 # abstract: >-
 #   One- or two-sentence summary.
-# cover: /assets/images/covers/paper.png    # otherwise a generated pattern is shown
+# cover: /assets/images/covers/paper.jpg    # key figure; otherwise a generated pattern is shown
+# cover_credit: "Figure 1 of the paper, reused under CC BY 4.0"   # needed for openly licensed figures
 # semantic_scholar_id: <id>                  # shows a live citation count
 ---
 ```
@@ -81,6 +82,15 @@ In `_data/cv.yml`, find the section and add an entry at the top (newest first):
 YAML tip: wrap a value in double quotes if it contains `: ` (colon + space) or starts with a special
 character (`[`, `{`, `&`, `*`, `#`, `!`, `|`, `>`, `%`, `@`).
 
+## Add a key figure to a publication
+
+1. Save the figure as a JPG/PNG in `assets/images/covers/` (any size; it is scaled to fit).
+   A 3:2 landscape image on a white background looks best next to the others.
+2. Add `cover: /assets/images/covers/<file>` to the publication's front matter.
+3. If the figure comes from an openly licensed paper (e.g. CC BY), add `cover_credit:` as shown above.
+   For papers that are not open access, use a figure Nikita has the right to post (e.g. her own
+   poster/slide figure, or one the publisher's author-rights policy allows).
+
 ## Replace the portrait
 
 Overwrite `assets/images/photos/nikita-mishra.jpg` with a higher-resolution headshot
@@ -93,5 +103,8 @@ Overwrite `assets/images/photos/nikita-mishra.jpg` with a higher-resolution head
 - A higher-resolution portrait (the current one is a small lab-page headshot).
 - `url` in `_config.yml` once the site has a public address.
 - The year of the Cal State LA Outstanding Oral Presentation Award (not stated in the source).
+- Key figures for the publications that still show a generated pattern (Angiology 2026, ISMRM 2026,
+  Springer 2022 chapter, ACS Spring 2021 abstract, SSRFC 2023 posters). Only the two open-access papers
+  had figures that could be reused.
 - The ISMRM 2027 submission listed on ORCID ("A simulation-based framework for quantifying kPL
   uncertainty for Hyperpolarized 13C MRI") can be added to `_publications/` once accepted.

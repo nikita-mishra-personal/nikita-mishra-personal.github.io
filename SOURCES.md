@@ -15,6 +15,8 @@ Where sources differed, the most specific or most recent one was used (noted bel
 | R | Stanford Recht Lab team page, [med.stanford.edu/recht-lab/team.html](https://med.stanford.edu/recht-lab/team.html) | Research interests (biochemistry via MR imaging and spectroscopy), Stanford MS completed June 2024, Spielman Lab membership, portrait photo |
 | CL | Forouzesh COMB Lab page, [neginf0.wixsite.com/neginf/lab](https://neginf0.wixsite.com/neginf/lab) | Lab name "Computational Molecular Biology Lab" |
 | I | ISMRM 2026 program, [session 504-04](https://echo.ismrm.org/program/ISMRM2026/at-a-glance/session/334) and [abstract page](https://echo.ismrm.org/abstracts/view/4bd2f823-d668-4d0e-aaaa-5c058df830e9) | ISMRM 2026 oral abstract: title, author list and spellings, Cape Town, 13 May 2026 |
+| G | Google Scholar profile (screenshot supplied on 24 Dec 2026) | Confirms the four indexed works and their venues |
+| F | [Molecules 26(8):2383](https://www.mdpi.com/1420-3049/26/8/2383) and [PMC10445270](https://pmc.ncbi.nlm.nih.gov/articles/PMC10445270/) (both CC BY 4.0) | Key-figure thumbnails: Figure 1 of each paper |
 | M | MD Anderson, [Magnetic Resonance Systems Lab](https://www.mdanderson.org/research/departments-labs-institutes/labs/magnetic-resonance-systems.html) | Link for the Bankson lab |
 
 ## Notes on specific items

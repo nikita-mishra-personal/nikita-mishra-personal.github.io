@@ -177,3 +177,7 @@ div.lazy {
         white-space: nowrap;
     }
 }
+
+.cover-credit {
+    font-size: 75%;
+}

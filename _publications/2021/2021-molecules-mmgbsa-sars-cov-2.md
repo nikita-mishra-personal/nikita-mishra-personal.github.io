@@ -3,6 +3,8 @@ title:          "An Effective MM/GBSA Protocol for Absolute Binding Free Energy 
 date:           2021-04-20
 type:           Journal Article
 selected:       true
+cover:          /assets/images/covers/2021-molecules-mmgbsa-fig1.jpg
+cover_credit:   "Figure 1 of the paper, reused under CC BY 4.0"
 pub:            "Molecules"
 pub_post:       ", 26(8), 2383,"
 pub_date:       "2021"
