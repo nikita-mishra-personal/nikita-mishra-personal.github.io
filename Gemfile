@@ -32,9 +32,12 @@ gem "wdm", "~> 0.2" if Gem.win_platform?
 gem "webrick", "~> 1.7"
 gem "kramdown-parser-gfm"
 
-# Standard-library gems that newer Ruby versions (3.4+) no longer load by default.
-# Listing them keeps `bundle exec jekyll serve` working on current Homebrew Ruby.
-gem "base64"
-gem "bigdecimal"
-gem "csv"
-gem "logger"
+# Standard-library gems that Ruby 3.4+ no longer loads by default.
+# Listing them keeps `bundle exec jekyll serve` working on current Homebrew Ruby;
+# older Rubies already ship them, so they are only added there.
+if Gem::Version.new(RUBY_VERSION) >= Gem::Version.new("3.4")
+  gem "base64"
+  gem "bigdecimal"
+  gem "csv"
+  gem "logger"
+end
