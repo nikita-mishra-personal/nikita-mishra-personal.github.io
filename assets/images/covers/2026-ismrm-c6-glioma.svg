@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Illustration: MRI of a brain tumor and an MR spectrum">
+  <rect width="600" height="400" fill="#ffffff"/>
+  <!-- MRI panel -->
+  <rect x="28" y="50" width="250" height="260" rx="14" fill="#14213d"/>
+  <ellipse cx="153" cy="178" rx="92" ry="108" fill="#5c6b87"/>
+  <ellipse cx="153" cy="178" rx="78" ry="94" fill="#8a97b0"/>
+  <path d="M153 86 C148 130 158 220 153 270" stroke="#5c6b87" stroke-width="4" fill="none"/>
+  <path d="M105 130 q18 10 8 28 M200 130 q-18 10 -8 28 M100 205 q22 -6 30 12 M206 205 q-22 -6 -30 12" stroke="#6f7d98" stroke-width="3" fill="none"/>
+  <circle cx="190" cy="160" r="26" fill="#e76f51"/>
+  <circle cx="190" cy="160" r="15" fill="#f4a261"/>
+  <rect x="156" y="126" width="68" height="68" fill="none" stroke="#ffd166" stroke-width="3" stroke-dasharray="7 5"/>
+  <text x="153" y="342" font-family="Lato, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#14213d" text-anchor="middle">MRI</text>
+  <!-- arrow -->
+  <path d="M226 160 L330 160" stroke="#ffd166" stroke-width="3" stroke-dasharray="7 5"/>
+  <!-- MRS panel -->
+  <line x1="320" y1="290" x2="575" y2="290" stroke="#14213d" stroke-width="3"/>
+  <path d="M325 288 L350 287 C356 287 358 190 364 190 C370 190 372 287 378 287 L384 287 C390 287 392 205 398 205 C404 205 406 287 412 287 L460 286 C467 286 469 150 476 150 C483 150 485 286 492 286 L520 285 C527 285 529 215 536 215 C543 215 545 286 552 286 L570 287" stroke="#2a9d8f" stroke-width="4" fill="none" stroke-linejoin="round"/>
+  <g font-family="Lato, Helvetica, Arial, sans-serif" font-size="15" fill="#14213d" text-anchor="middle">
+    <text x="364" y="180">Cho</text><text x="398" y="195">Cr</text><text x="476" y="140">NAA</text><text x="536" y="205">Lip</text>
+    <text x="560" y="312" font-size="13" fill="#5c6b87">ppm</text>
+  </g>
+  <text x="447" y="342" font-family="Lato, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#14213d" text-anchor="middle">MRS</text>
+</svg>

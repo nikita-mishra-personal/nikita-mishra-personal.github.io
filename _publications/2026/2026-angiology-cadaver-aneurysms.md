@@ -3,6 +3,7 @@ title:          "Clinically Silent Multi-Territory Aneurysms in Cadavers: A Case
 date:           2026-05-07
 type:           Journal Article
 selected:       true
+cover:          /assets/images/covers/2026-angiology-cadaver-aneurysms.svg
 pub:            "Angiology"
 pub_post:       ", published online"
 pub_date:       "May 2026"

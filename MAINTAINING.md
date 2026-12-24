@@ -42,7 +42,8 @@ links:
 # optional:
 # abstract: >-
 #   One- or two-sentence summary.
-# cover: /assets/images/covers/paper.jpg    # key figure; otherwise a generated pattern is shown
+# cover: /assets/images/covers/paper.jpg    # key figure; without it the entry is shown text-only
+# cover_alt: "Short description of the image"  # optional; defaults to the title
 # cover_credit: "Figure 1 of the paper, reused under CC BY 4.0"   # needed for openly licensed figures
 # semantic_scholar_id: <id>                  # shows a live citation count
 ---
@@ -103,8 +104,10 @@ Overwrite `assets/images/photos/nikita-mishra.jpg` with a higher-resolution head
 - A higher-resolution portrait (the current one is a small lab-page headshot).
 - `url` in `_config.yml` once the site has a public address.
 - The year of the Cal State LA Outstanding Oral Presentation Award (not stated in the source).
-- Key figures for the publications that still show a generated pattern (Angiology 2026, ISMRM 2026,
-  Springer 2022 chapter, ACS Spring 2021 abstract, SSRFC 2023 posters). Only the two open-access papers
-  had figures that could be reused.
+- Real key figures for six publications. Only the two open-access papers (Molecules 2021,
+  ACS Applied Bio Materials 2023) show an actual figure from the paper. The other six (Angiology 2026,
+  ISMRM 2026, Springer 2022 chapter, ACS Spring 2021 abstract, two SSRFC 2023 posters) show original
+  topic illustrations drawn for this site (`assets/images/covers/*.svg`), because their figures are not
+  openly licensed or not public. Swap in Nikita's own figures when available (same `cover:` field).
 - The ISMRM 2027 submission listed on ORCID ("A simulation-based framework for quantifying kPL
   uncertainty for Hyperpolarized 13C MRI") can be added to `_publications/` once accepted.

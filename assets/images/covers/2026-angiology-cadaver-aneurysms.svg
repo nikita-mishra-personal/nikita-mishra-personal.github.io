@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Illustration: arteries with aneurysms in several vascular territories">
+  <rect width="600" height="400" fill="#ffffff"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- main trunk and branches -->
+    <path d="M300 380 L300 230 C300 180 250 150 190 120 L110 70" stroke="#c0392b" stroke-width="34"/>
+    <path d="M300 230 C300 180 350 150 410 120 L490 70" stroke="#c0392b" stroke-width="34"/>
+    <path d="M300 300 C350 300 420 310 470 340 L540 380" stroke="#c0392b" stroke-width="26"/>
+    <path d="M300 300 C250 300 180 310 130 340 L60 380" stroke="#c0392b" stroke-width="26"/>
+    <!-- inner lumen highlight -->
+    <path d="M300 380 L300 230 C300 180 250 150 190 120 L110 70" stroke="#e57364" stroke-width="12"/>
+    <path d="M300 230 C300 180 350 150 410 120 L490 70" stroke="#e57364" stroke-width="12"/>
+    <path d="M300 300 C350 300 420 310 470 340 L540 380" stroke="#e57364" stroke-width="8"/>
+    <path d="M300 300 C250 300 180 310 130 340 L60 380" stroke="#e57364" stroke-width="8"/>
+  </g>
+  <!-- saccular aneurysms -->
+  <circle cx="160" cy="70" r="34" fill="#c0392b"/><circle cx="160" cy="70" r="22" fill="#e57364"/>
+  <circle cx="455" cy="320" r="26" fill="#c0392b"/><circle cx="455" cy="320" r="16" fill="#e57364"/>
+  <!-- fusiform aneurysm -->
+  <ellipse cx="445" cy="104" rx="46" ry="30" transform="rotate(-32 445 104)" fill="#c0392b"/>
+  <ellipse cx="445" cy="104" rx="32" ry="18" transform="rotate(-32 445 104)" fill="#e57364"/>
+  <g fill="none" stroke="#1f3a5f" stroke-width="3" stroke-dasharray="6 5">
+    <circle cx="160" cy="70" r="46"/><circle cx="445" cy="104" r="58"/><circle cx="455" cy="320" r="38"/>
+  </g>
+</svg>

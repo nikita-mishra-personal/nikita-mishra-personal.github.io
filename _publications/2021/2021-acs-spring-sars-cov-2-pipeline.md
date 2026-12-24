@@ -3,6 +3,7 @@ title:          "An automated pipeline for studying binding affinity of SARS-CoV
 date:           2021-04-16
 type:           Conference Abstract
 selected:       false
+cover:          /assets/images/covers/2021-acs-spring-sars-cov-2-pipeline.svg
 pub_pre:        "Invited oral presentation, "
 pub:            "ACS Spring 2021 National Meeting"
 pub_post:       ", “A Call to Action: The Many Roles of Computational Chemistry in Addressing COVID-19,”"
