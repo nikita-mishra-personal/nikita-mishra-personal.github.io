@@ -7,154 +7,200 @@
 # - A section with `groups:` is shown as labeled tags (used for skills and languages).
 # To add a new section, copy an existing one; no HTML/template changes are needed.
 #
-# Every fact here was checked against a public source; see SOURCES.md.
+# Main source: Nikita's CV (assets/files/Nikita_Mishra_CV.pdf). See SOURCES.md.
 
 sections:
 
 - title: Research Experience
   icon: fas fa-flask
   entries:
-  - role: Graduate Student Researcher
+  - role: Graduate Student Research Assistant
     org: The University of Texas MD Anderson Cancer Center
-    dept: "Magnetic Resonance Systems Lab (PI: James Bankson)"
+    dept: "Magnetic Resonance Systems Lab (MRSL) (PI: James Bankson)"
     location: Houston, TX
-    date: Jul. 2024 &ndash; present
+    date: Aug. 2024 &ndash; present
+    description: Magnetic resonance for metabolic monitoring with non-proton nuclei.
   - role: Graduate Research Assistant
     org: Stanford University
-    dept: "Magnetic Resonance Spectroscopy &amp; Imaging Lab (PI: Daniel Spielman)"
+    dept: "Spielman Lab (PI: Daniel Spielman)"
     location: Stanford, CA
-    date: Jan. 2023 &ndash; Nov. 2024
+    date: Sep. 2023 &ndash; Jul. 2024
+    description: MR spectroscopy and DCE imaging for glioblastoma monitoring at 11.7&nbsp;T (Bruker).
   - role: Brain Magnetic Resonance Spectroscopy Intern
     org: Calico Life Sciences
     location: South San Francisco, CA
     date: Jun. 2023 &ndash; Sep. 2023
-  - role: Research Assistant
+    description: Metabolite monitoring in aged mice at 9.4&nbsp;T (Bruker).
+  - role: Graduate Research Assistant
+    org: Stanford University
+    dept: "Covert Lab (PI: Markus Covert)"
+    location: Stanford, CA
+    date: Jan. 2023 &ndash; Jun. 2023
+    description: Whole-cell modeling and bacterial genetics.
+  - role: Undergraduate Research Assistant
     org: California State University, Los Angeles
-    dept: "Department of Computer Science, Computational Molecular Biology Lab (PI: Negin Forouzesh)"
+    dept: "Computational Molecular Biology (COMB) Lab (PI: Negin Forouzesh)"
     location: Los Angeles, CA
-    date: Dec. 2020 &ndash; Jan. 2023
+    date: Oct. 2020 &ndash; Sep. 2022
     description: >-
-      Built a pipeline to analyze the binding free energy of SARS-CoV-2 and the human ACE2 receptor as the virus mutates.
-  - role: Research Assistant
+      Computational modeling of viral protein binding and energetics. Honors thesis: a computational pipeline to
+      study the effects of viral mutations on the binding free energy of SARS-CoV-2 to the human angiotensin-converting
+      enzyme 2 (ACE2) receptor.
+  - role: Undergraduate Research Assistant
     org: California State University, Los Angeles
-    dept: "Department of Chemistry, Metal&ndash;Organic Framework Lab (PI: Yangyang Liu)"
+    dept: "Metal&ndash;Organic Framework (MOF) Research Group (PI: Yangyang Liu)"
     location: Los Angeles, CA
     date: Mar. 2020 &ndash; May 2022
-    description: >-
-      Explored metal&ndash;organic frameworks (MOFs) for biomedical applications, including drug delivery and mRNA protection.
+    description: Drug and mRNA vaccine delivery with biosynthetics.
 
 - title: Honors &amp; Awards
   icon: fas fa-award
   entries:
-  - role: First Place, Engineering &amp; Computer Science
+  - role: Summer Extension Funding (pitch award)
+    org: Stanford Mussallem Center for Biodesign
+    date: 2023
+  - role: First Place, Engineering &amp; Computer Science Division
     org: 36th Annual CSU Student Research Competition
-    date: Apr. 2022
+    date: 2022
+  - role: Invited Speaker
+    org: Cal State LA LAunchpad
+    date: 2022
+  - role: Selected Campus Delegate and Outstanding Oral Presentation Award
+    org: Cal State LA 30th Symposium on Research, Scholarship, and Creative Activities
+    date: 2022
   - role: <i>Summa cum laude</i>
     org: California State University, Los Angeles
-    date: May 2022
-  - role: Outstanding Oral Presentation Award
-    org: Cal State LA Student Symposium on Research, Scholarship, and Creative Activities
-  - role: Anthony J. Andreoli Endowed Scholarship
+    date: 2022
+  - role: Oral Technical Presenter
+    org: American Chemical Society Spring 2021 Meeting
+    date: 2021
+  - role: Anthony J. Andreoli Scholarship
     org: California State University, Los Angeles
-  - role: Edison Scholarship
+    date: 2021
+  - role: Dermody Fund Recipient
     org: California State University, Los Angeles
-  - role: Elliott Barton Scholarship
+    date: 2021
+  - role: Edison Scholar
     org: California State University, Los Angeles
+    date: 2021
+  - role: Elliot R. Barton Endowment Recipient
+    org: California State University, Los Angeles
+    date: 2021
   - role: John B. Willis Scholarship
     org: California State University, Los Angeles
-  - role: Scholarship from the Dermody Fund
+    date: 2021
+  - role: Special Recognition, Honors College
     org: California State University, Los Angeles
+    date: 2019 &ndash; 2022
   - role: Dean's List
     org: California State University, Los Angeles
+    date: 2019 &ndash; 2022
 
-- title: Professional Experience
+- title: Employment
   icon: fas fa-briefcase
-  entries:
-  - role: Healthcare Consultant (part-time)
-    org: Biotech Connection &ndash; Bay Area, Inc.
-    location: San Francisco, CA
-    date: Jan. 2023 &ndash; Jun. 2024
-  - role: Consultant
-    org: Stanford Health Care
-    location: Stanford, CA
-    date: Sep. 2022 &ndash; Jan. 2023
-  - role: Medical Scribe (part-time)
-    org: Pacific Nephrology
-    location: Los Angeles, CA
-    date: Aug. 2021 &ndash; May 2022
-    description: >-
-      Spoke primarily in Mandarin to serve diverse communities of patients alongside physicians.
-
-- title: Teaching &amp; University Roles
-  icon: fas fa-chalkboard-teacher
   entries:
   - role: Teaching Assistant
     org: Rice University
     location: Houston, TX
     date: Aug. 2026 &ndash; present
-  - role: Community Associate (part-time)
-    org: Stanford University
-    date: Sep. 2023 &ndash; Jun. 2024
-  - role: Course Administrator (part-time)
-    org: Stanford University
+  - role: Academic and Standardized Test Tutor
+    org: Luminous Prep
+    location: Greenwich, CT
+    date: Jan. 2023 &ndash; present
+  - role: Consulting Intern
+    org: Biotech Connection Bay Area
+    location: San Francisco, CA
+    date: Jan. 2023 &ndash; Jun. 2023
+  - role: Assistant Course Administrator, Biology Core Courses
+    org: Department of Biology, Stanford University
+    location: Stanford, CA
     date: Sep. 2022 &ndash; Jun. 2024
-  - role: Teaching Assistant (part-time)
-    org: Stanford University
+  - role: Teaching Assistant, Systems Biology
+    org: Department of Bioengineering, Stanford University
+    location: Stanford, CA
     date: Sep. 2022 &ndash; Dec. 2022
-  - role: Student Mentor
-    org: Honors Academy, Early Entrance Program, California State University, Los Angeles
+  - role: Consultant
+    org: Stanford Healthcare Consulting Group, Stanford University
+    location: Stanford, CA
+    date: Sep. 2022 &ndash; Dec. 2022
+  - role: Research Assistant
+    org: Department of Computer Science, California State University, Los Angeles
+    location: Los Angeles, CA
+    date: Oct. 2021 &ndash; May 2022
+  - role: Medical Scribe
+    org: Golden Pacific Nephrology
+    location: Monterey Park, CA
+    date: Aug. 2021 &ndash; May 2022
+    description: >-
+      Spoke primarily in Mandarin to serve diverse communities of patients alongside physicians.
+  - role: Summer Research Fellow, Department of Defense Fellowship
+    org: Department of Chemistry &amp; Biochemistry, California State University, Los Angeles
+    location: Los Angeles, CA
+    date: Jun. 2021 &ndash; Aug. 2021
 
-- title: Leadership &amp; Service
+- title: Service &amp; Activities
   icon: fas fa-hands-helping
   entries:
+  - role: General Member
+    org: Engineers Without Borders, Houston Chapter
+    location: Houston, TX
+    date: Aug. 2025 &ndash; present
+    description: Engineering projects in global health settings.
   - role: Volunteer
-    org: Engineers Without Borders USA
-    date: Jan. 2026 &ndash; present
-  - role: Web Developer, Application Manager, Head of Outreach &amp; Design
-    org: Sahaay Foundation
-    date: Apr. 2018 &ndash; May 2022
-    description: >-
-      Maintained the website in Hindi and English and communicated with applicants for funding for this nonprofit,
-      which provides education to children from low-income families.
-  - role: Founder
-    org: "Your World, Our Future: Girls in STEM"
-    date: 2019 &ndash; 2022
-    description: A nonprofit that aims to help girls in STEM.
-  - role: President and Treasurer
-    org: I-AM-PRE-MED Club, California State University, Los Angeles
-    date: 2019 &ndash; 2022
-  - role: Member and Certified Peer Health Educator
-    org: Student Health Advisory Committee, California State University, Los Angeles
-    date: Dec. 2020 &ndash; May 2022
-
-- title: Clinical Volunteering
-  icon: fas fa-hand-holding-medical
-  entries:
-  - role: Dialysis Volunteer
     org: Texas Children's Hospital
     location: Houston, TX
     date: Aug. 2024 &ndash; Jun. 2025
+    description: Worked with hospital staff to improve pediatric dialysis patient care and experiences.
   - role: Volunteer
     org: Stanford Health Care
-    date: May 2023 &ndash; Jun. 2024
+    location: Stanford, CA
+    date: May 2023 &ndash; Feb. 2024
+    description: Assisted hospital staff to improve cancer patient care and experiences at Stanford Hospital.
   - role: Volunteer
-    org: Pacific Free Clinic, Stanford School of Medicine
+    org: Cardinal Free Clinics (Pacific Free Clinic), Stanford
     date: Dec. 2022 &ndash; Jun. 2024
+    description: Facilitated weekly free clinics for uninsured people in the San Jose area.
+  - role: Member and Certified Peer Health Educator
+    org: Student Health Advisory Committee, California State University, Los Angeles
+    date: Dec. 2020 &ndash; May 2022
+    description: Worked with campus partners to spread awareness about health topics.
   - role: Volunteer Counselor (Listener)
     org: 7 Cups
     date: Oct. 2020 &ndash; May 2021
+  - role: Student Mentor
+    org: Honors Academy, Early Entrance Program, California State University, Los Angeles
+    date: Jun. 2020 &ndash; Jul. 2020
+    description: >-
+      Facilitated a summer program for prospective students and communicated with the administration about students.
+  - role: President and Treasurer
+    org: I-AM-PRE-MED Club, California State University, Los Angeles
+    date: 2019 &ndash; 2022
+  - role: Founder
+    org: "Your World, Our Future"
+    date: Oct. 2018 &ndash; May 2024
+    description: >-
+      Girls in STEM outreach project
+      (<a href="https://www.yourworld-ourfuture.com/" target="_blank" rel="noopener">yourworld-ourfuture.com</a>).
+  - role: Web Developer, Application Manager, Head of Outreach &amp; Design
+    org: The Sahaay Foundation
+    date: Apr. 2018 &ndash; present
+    description: >-
+      International educational opportunity and scholarship program
+      (<a href="https://www.thesahaayfoundation.org/" target="_blank" rel="noopener">thesahaayfoundation.org</a>).
 
 - title: Skills
   icon: fas fa-tools
   groups:
-  - label: Magnetic resonance
-    items: [MRI, NMR]
-  - label: Programming &amp; computing
-    items: [Python, R, MATLAB, Java, Bash, High-Performance Computing (HPC), Anaconda, Web Development]
-  - label: Molecular modeling
-    items: [AmberMD]
-  - label: Chemistry
-    items: [Inorganic Synthesis, Inorganic Materials]
+  - label: Wet lab
+    items: [Metabolomics, Microfluidics, Live-cell microscopy, Inorganic &amp; organic syntheses, Bacterial engineering, Kinetic experiments, PXRD, NMR/MR spectroscopy &amp; imaging]
+  - label: Animal handling
+    items: [Stereotaxic surgery, Tail-vein injection (rat &amp; mouse), Tumor implantation, Drug administration]
+  - label: Programming
+    items: [MATLAB, R, Linux/Bash, Python]
+  - label: Tools &amp; frameworks
+    items: [ParaVision (Bruker), AmberMD, Benchling, PyMOL]
+  - label: Other computational
+    items: [HPC, Molecular dynamics, Spectral fitting, Statistics]
 
 - title: Languages
   icon: fas fa-language

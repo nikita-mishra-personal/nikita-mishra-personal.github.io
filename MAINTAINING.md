@@ -15,7 +15,7 @@ site current. Run `bundle exec jekyll serve` while editing and refresh the brows
 | Bold a new spelling of Nikita's name, or link a co-author | `_data/authors.yml` |
 | Change the menu | `_data/navigation.yml` |
 | Show/hide home-page sections, number of news items | `_data/display.yml` |
-| Add a CV PDF | put it in `assets/files/`, set `cv_link: /assets/files/<name>.pdf` in `_data/profile.yml` |
+| Update the CV | replace `assets/files/Nikita_Mishra_CV.pdf` with the new PDF (keep the file name) |
 
 ## Add a publication
 
@@ -99,8 +99,7 @@ Overwrite `assets/images/photos/nikita-mishra.jpg` with a higher-resolution head
 
 ## Open items to fill in
 
-- Confirm the assumed dates on the Experience page: Sahaay Foundation end (May 2022), and
-  2019 – 2022 for the Girls in STEM founder role and the I-AM-PRE-MED officer role.
+- Exact dates for the I-AM-PRE-MED President/Treasurer role (shown as 2019 – 2022; not on the CV).
 - `url` in `_config.yml` once the site has a public address.
 - The year of the Cal State LA Outstanding Oral Presentation Award (not stated in the source).
 - Real key figures for four publications. Molecules 2021 (Figure 3), the ACS Spring 2021 talk (Figure 1 of

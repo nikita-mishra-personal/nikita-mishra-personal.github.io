@@ -2,7 +2,7 @@
 # Edit this file to update the home page. Restart is NOT needed for `_data/` changes
 # (the dev server picks them up automatically).
 #
-# Every fact here was checked against a public source; see SOURCES.md.
+# Every fact here was checked against a source (her CV, LinkedIn, ORCID, publications); see SOURCES.md.
 
 primary_name: "Nikita Mishra"
 secondary_name: ""          # e.g. a name in another script; shown small next to the name
@@ -16,7 +16,7 @@ positions:
 # ---- Contact and profile links ---------------------------------------------
 # Leave a field empty ("") or comment it out to hide its icon.
 email: "nom2@rice.edu"
-cv_link: ""                 # e.g. /assets/files/Nikita_Mishra_CV.pdf after adding the PDF
+cv_link: /assets/files/Nikita_Mishra_CV.pdf   # replace the PDF (same name) to update the CV everywhere
 linkedin: nikita-mishra-08393a22a
 orcid: 0000-0002-6478-2772
 gscholar: _ay9aFMAAAAJ      # Google Scholar user id (the part after user= in the profile URL)
@@ -36,34 +36,37 @@ short_bio: >-
   <p>
     I am an MD/PhD student at <a href="https://www.bcm.edu/" target="_blank" rel="noopener">Baylor College of Medicine</a>
     and <a href="https://www.rice.edu/" target="_blank" rel="noopener">Rice University</a>, where I am pursuing a PhD in Bioengineering.
-    I am a graduate student researcher in the
+    I am a graduate student research assistant in the
     <a href="https://www.mdanderson.org/research/departments-labs-institutes/labs/magnetic-resonance-systems.html" target="_blank" rel="noopener">Magnetic Resonance Systems Lab</a>
-    of Dr. James Bankson at The University of Texas MD Anderson Cancer Center.
-    My research interests lie in using magnetic resonance techniques, including imaging and spectroscopy, to understand biochemistry.
+    of Dr. James Bankson at The University of Texas MD Anderson Cancer Center, where I work on magnetic resonance
+    methods for metabolic monitoring with non-proton nuclei.
   </p>
   <p>
-    I earned my M.S. in Bioengineering at <a href="https://bioengineering.stanford.edu/" target="_blank" rel="noopener">Stanford University</a>,
-    where I worked in Dr. Daniel Spielman's
-    <a href="https://med.stanford.edu/spielmangroup.html" target="_blank" rel="noopener">Magnetic Resonance Spectroscopy &amp; Imaging Lab</a>
-    and interned in brain magnetic resonance spectroscopy at Calico Life Sciences.
+    I earned my M.S. in Bioengineering at <a href="https://bioengineering.stanford.edu/" target="_blank" rel="noopener">Stanford University</a>.
+    There I used MR spectroscopy and dynamic contrast-enhanced (DCE) imaging at 11.7&nbsp;T to monitor glioblastoma in
+    Dr. Daniel Spielman's <a href="https://med.stanford.edu/spielmangroup.html" target="_blank" rel="noopener">lab</a>,
+    worked on whole-cell modeling and bacterial genetics in Dr. Markus Covert's <a href="https://www.covert.stanford.edu/" target="_blank" rel="noopener">lab</a>,
+    and, as an intern at Calico Life Sciences, monitored brain metabolites in aged mice with MR spectroscopy at 9.4&nbsp;T.
+  </p>
+  <p>
     Before that, I entered California State University, Los Angeles through its Early Entrance Program and graduated
     <i>summa cum laude</i> with a B.S. in Biochemistry and a minor in Bioinformatics &amp; Computational Biology.
-    At Cal State LA I built a computational pipeline to analyze the binding free energy of SARS-CoV-2 variants and the human ACE2 receptor
-    in Dr. Negin Forouzesh's
-    <a href="https://neginf0.wixsite.com/neginf/lab" target="_blank" rel="noopener">Computational Molecular Biology Lab</a>,
-    and explored metal&ndash;organic frameworks for biomedical applications, including drug delivery and mRNA protection, in Dr. Yangyang Liu's lab.
+    For my honors thesis, I built a computational pipeline to study how viral mutations affect the binding free energy of
+    SARS-CoV-2 to the human ACE2 receptor in Dr. Negin Forouzesh's
+    <a href="https://neginf0.wixsite.com/neginf/lab" target="_blank" rel="noopener">Computational Molecular Biology Lab</a>.
+    I also studied metal&ndash;organic frameworks for drug and mRNA vaccine delivery in Dr. Yangyang Liu's group.
   </p>
 
 # ---- Home-page card: Education ----------------------------------------------
 # `logo` is optional for every entry. Put logo images in assets/images/logos/ and
 # reference them as /assets/images/logos/<file>. Without a logo, an icon is shown.
 education:
-- name: Baylor College of Medicine
-  position: Doctor of Medicine (MD)
-  date: Jul. 2024 &ndash; present
 - name: Rice University
-  position: Doctor of Philosophy (PhD), Bioengineering
+  position: Ph.D. in Bioengineering
   date: Aug. 2026 &ndash; present
+- name: Baylor College of Medicine
+  position: M.D.
+  date: Jul. 2024 &ndash; present
 - name: Stanford University
   position: M.S. in Bioengineering
   date: Sep. 2022 &ndash; Jun. 2024
@@ -74,24 +77,28 @@ education:
   date: Aug. 2019 &ndash; May 2022
 
 # ---- Home-page card: Research experience (most recent first) ----------------
-# The full list, including professional roles, teaching and service, is in _data/cv.yml.
+# The full list, including employment, teaching and service, is in _data/cv.yml.
 experience:
 - name: UT MD Anderson Cancer Center
   dept: "Magnetic Resonance Systems Lab (PI: James Bankson)"
-  position: Graduate Student Researcher
-  date: Jul. 2024 &ndash; present
+  position: Graduate Student Research Assistant
+  date: Aug. 2024 &ndash; present
 - name: Stanford University
-  dept: "Magnetic Resonance Spectroscopy &amp; Imaging Lab (PI: Daniel Spielman)"
+  dept: "Spielman Lab (PI: Daniel Spielman)"
   position: Graduate Research Assistant
-  date: Jan. 2023 &ndash; Nov. 2024
+  date: Sep. 2023 &ndash; Jul. 2024
 - name: Calico Life Sciences
   position: Brain Magnetic Resonance Spectroscopy Intern
   date: Jun. 2023 &ndash; Sep. 2023
+- name: Stanford University
+  dept: "Covert Lab (PI: Markus Covert)"
+  position: Graduate Research Assistant
+  date: Jan. 2023 &ndash; Jun. 2023
 - name: California State University, Los Angeles
-  dept: "Computational Molecular Biology Lab (PI: Negin Forouzesh)"
-  position: Research Assistant
-  date: Dec. 2020 &ndash; Jan. 2023
+  dept: "Computational Molecular Biology (COMB) Lab (PI: Negin Forouzesh)"
+  position: Undergraduate Research Assistant
+  date: Oct. 2020 &ndash; Sep. 2022
 - name: California State University, Los Angeles
-  dept: "Metal&ndash;Organic Framework Lab (PI: Yangyang Liu)"
-  position: Research Assistant
+  dept: "Metal&ndash;Organic Framework Research Group (PI: Yangyang Liu)"
+  position: Undergraduate Research Assistant
   date: Mar. 2020 &ndash; May 2022

@@ -36,16 +36,6 @@
                     </div>
                 </div>
 
-                {% if profile.email and profile.email != "" %}
-                <div class="row small mt-1">
-                    <div class="col text-center">
-                        <a class="email-text" href="mailto:{{ profile.email | encode_email }}">
-                            {{ profile.email | replace: "@", "(at)" }}
-                        </a>
-                    </div>
-                </div>
-                {% endif %}
-
                 <div class="row pt-2">
                     <div class="col text-center h4 mb-0">
                         {% if profile.email and profile.email != "" %}
@@ -90,8 +80,8 @@
                         {% endif %}
 
                         {% if profile.cv_link and profile.cv_link != "" %}
-                        <a class="px-1 no-break" target="_blank" rel="noopener" href="{{ profile.cv_link | relative_url }}" title="Curriculum Vitae" aria-label="Curriculum Vitae">
-                            <i class="fas fa-file-alt"></i>
+                        <a class="px-1 no-break" target="_blank" rel="noopener" href="{{ profile.cv_link | relative_url }}" title="CV" aria-label="CV (PDF)">
+                            <i class="ai ai-cv"></i>
                         </a>
                         {% endif %}
                     </div>

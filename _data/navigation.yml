@@ -8,3 +8,5 @@ pages:
   url: /publications
 - name: Experience
   url: /experience
+- name: CV
+  url: /cv

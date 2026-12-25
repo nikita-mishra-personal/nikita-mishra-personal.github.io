@@ -1,0 +1,61 @@
+---
+layout: default
+title: CV
+navbar_title: CV
+description: Curriculum vitae of Nikita Mishra.
+---
+{%- comment -%}
+Shows the PDF set as `cv_link` in _data/profile.yml, rendered page by page with PDF.js so it
+works the same on phones and desktops. To update the CV, replace
+assets/files/Nikita_Mishra_CV.pdf with the new PDF (keep the file name).
+{%- endcomment -%}
+{%- assign cv = site.data.profile.cv_link | relative_url -%}
+<div class="row">
+    <div class="col-12 col-xl-10 mx-auto">
+        <div class="d-flex flex-wrap align-items-center pt-4 mb-3">
+            <h1 class="h2 mb-0 mr-auto">Curriculum Vitae</h1>
+            <a class="btn btn-sm btn-outline-accent mt-2 mt-sm-0" href="{{ cv }}" download="Nikita_Mishra_CV.pdf">
+                <i class="fas fa-download mr-1" aria-hidden="true"></i> Download PDF
+            </a>
+        </div>
+        <div id="cv-pages" class="cv-pages" data-src="{{ cv }}" aria-label="Curriculum vitae of Nikita Mishra">
+            <div class="bg-white shadow-sm rounded-xl p-4 text-muted small" id="cv-status">Loading CV&hellip;</div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+(function () {
+    var box = document.getElementById("cv-pages");
+    var status = document.getElementById("cv-status");
+    var src = box.getAttribute("data-src");
+    function fallback() {
+        status.innerHTML = 'The CV could not be displayed here. <a href="' + src + '" target="_blank" rel="noopener">Open the PDF</a>.';
+    }
+    if (!window.pdfjsLib) { fallback(); return; }
+    pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+    pdfjsLib.getDocument(src).promise.then(function (pdf) {
+        status.remove();
+        var chain = Promise.resolve();
+        for (var n = 1; n <= pdf.numPages; n++) {
+            (function (n) {
+                chain = chain.then(function () { return pdf.getPage(n); }).then(function (page) {
+                    var width = box.clientWidth;
+                    var base = page.getViewport({ scale: 1 });
+                    var ratio = window.devicePixelRatio || 1;
+                    var viewport = page.getViewport({ scale: (width / base.width) * ratio });
+                    var canvas = document.createElement("canvas");
+                    canvas.className = "cv-page shadow-sm rounded-xl mb-3";
+                    canvas.width = viewport.width; canvas.height = viewport.height;
+                    canvas.setAttribute("role", "img");
+                    canvas.setAttribute("aria-label", "CV page " + n + " of " + pdf.numPages);
+                    box.appendChild(canvas);
+                    return page.render({ canvasContext: canvas.getContext("2d"), viewport: viewport }).promise;
+                });
+            })(n);
+        }
+        return chain;
+    }).catch(fallback);
+})();
+</script>

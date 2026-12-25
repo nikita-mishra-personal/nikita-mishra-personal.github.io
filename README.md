@@ -11,6 +11,7 @@ Pages:
 | --- | --- | --- |
 | `/` | Portrait, links, About Me, Education / Research Experience, News, Selected Publications | `_data/profile.yml`, `_news/`, `_publications/` |
 | `/publications` | All publications grouped by year | `_publications/` |
+| `/cv` | Embedded CV PDF with a download button | replace `assets/files/Nikita_Mishra_CV.pdf` |
 | `/experience` | Research, honors & awards, professional, teaching, service, volunteering, skills, languages | `_data/cv.yml` |
 
 **How to update the content:** see [MAINTAINING.md](MAINTAINING.md).

@@ -353,3 +353,25 @@ html[data-theme="dark"] .theme-toggle:focus {
     outline: 2px solid var(--accent);
     outline-offset: 2px;
 }
+
+/* ---- CV page ---- */
+.cv-page {
+    display: block;
+    width: 100%;
+    height: auto;
+    background-color: #ffffff;
+}
+.btn-outline-accent {
+    color: var(--accent);
+    border-color: var(--accent);
+}
+.btn-outline-accent:hover,
+.btn-outline-accent:focus {
+    color: #ffffff;
+    background-color: var(--accent);
+    border-color: var(--accent);
+}
+html[data-theme="dark"] .btn-outline-accent:hover,
+html[data-theme="dark"] .btn-outline-accent:focus {
+    color: #121417;
+}

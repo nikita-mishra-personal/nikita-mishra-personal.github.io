@@ -7,6 +7,7 @@ Where sources differed, the most specific or most recent one was used (noted bel
 
 | # | Source | Used for |
 | --- | --- | --- |
+| CV | Nikita's CV, `assets/files/Nikita_Mishra_CV.pdf` (supplied by Pratyush on 25 Dec 2026) | **Primary source** for education, research, employment, honors, service, skills, and dates; takes precedence over LinkedIn where they differ |
 | L | LinkedIn profile, linkedin.com/in/nikita-mishra-08393a22a (viewed from a screen recording supplied on 24 Dec 2026) | Headline, all experience entries and dates, education and dates, volunteering, skills, languages, courses, publication list |
 | O | ORCID record [0000-0002-6478-2772](https://orcid.org/0000-0002-6478-2772) (public API) | Education dates (incl. Rice PhD 2026–), full list of works |
 | C | [Crossref](https://www.crossref.org/) metadata for each DOI | Exact titles, author lists, venues, volume/issue/pages, publication dates |
@@ -19,17 +20,22 @@ Where sources differed, the most specific or most recent one was used (noted bel
 | F | [Molecules 26(8):2383](https://www.mdpi.com/1420-3049/26/8/2383) and [PMC10445270](https://pmc.ncbi.nlm.nih.gov/articles/PMC10445270/) (both CC BY 4.0) | Key-figure thumbnails: Figures 3 and 1 of the Molecules paper (Molecules entry and ACS Spring 2021 talk), Figure 1 of the review |
 | M | MD Anderson, [Magnetic Resonance Systems Lab](https://www.mdanderson.org/research/departments-labs-institutes/labs/magnetic-resonance-systems.html) | Link for the Bankson lab |
 
-| U | Pratyush Muthukumar (direct input, 24–25 Dec 2026) | Rice PhD start (Aug. 2026), Rice Teaching Assistant (Aug. 2026 –), email address, Google Scholar profile, removal of "present" for Sahaay |
+| U | Pratyush Muthukumar (direct input, 24–25 Dec 2026) | Rice Teaching Assistant (Aug. 2026 –), email address shown on the site (nom2@rice.edu), Google Scholar profile |
 | P | MD Anderson Magnetic Resonance Systems Lab, [lab members page](https://www.mdanderson.org/research/departments-labs-institutes/labs/magnetic-resonance-systems/lab-members.html) | Portrait (current headshot) |
 
 ## Notes on specific items
 
-- **Assumed dates (please confirm):** Sahaay Foundation shown as Apr. 2018 – May 2022 (LinkedIn says
-  "present", which is out of date; May 2022 is when she finished at Cal State LA). The Girls in STEM founder
-  role and the I-AM-PRE-MED President/Treasurer role are shown as 2019 – 2022 (her Cal State LA years);
-  no source gives exact dates.
+- **CV vs. other sources:** where the CV and LinkedIn differ (e.g. lab dates, job titles, "Golden Pacific
+  Nephrology", "Stanford Healthcare Consulting Group", "Cardinal Free Clinics"), the CV is used.
+  Exceptions: publication author lists and spellings follow the published records (the CV lists the ISMRM
+  authors as "Hurd, A." and "Narian, N."; the ISMRM program has Ralph Hurd and Niven Narain, plus Phil M. Adamson,
+  and the ACS Applied Bio Materials author order is Mishra, Quon, Nguyen, …). The email shown is nom2@rice.edu
+  (from Pratyush); the CV PDF lists nikita.mishra@bcm.edu.
+- **Not on the CV but kept:** Rice Teaching Assistant (from Pratyush), 7 Cups listener (LinkedIn),
+  I-AM-PRE-MED President/Treasurer (Cal State LA news; shown as 2019 – 2022, her Cal State LA years, exact
+  dates unknown). The Stanford "Community Associate" role (LinkedIn only) was dropped to match the CV.
 
-- **Rice PhD start (Aug. 2026):** month from Pratyush; year matches ORCID (2026–2030).
+- **Rice PhD start (Aug. 2026):** from the CV (08/26); matches ORCID (2026–2030).
 - **ISMRM 2026 authors:** ORCID omits Phil M. Adamson and spells "Niven Narian"; the ISMRM program
   lists Adamson and spells "Niven Narain" (matching the cited reference). The ISMRM list is used.
 - **Springer chapter year:** Crossref and ORCID give 2012 for this chapter, which is a metadata error
