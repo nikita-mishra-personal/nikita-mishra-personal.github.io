@@ -394,3 +394,13 @@ html[data-theme="dark"] .btn-outline-accent:focus {
         margin: 0 auto;
     }
 }
+
+/* ---- News list ---- */
+.news-list .news-date {
+    flex: 0 0 5.5rem;
+    padding-top: 0.05rem;
+}
+.news-list .news-text {
+    flex: 1 1 auto;
+    min-width: 0;
+}

@@ -92,6 +92,6 @@ After that, updating the site is: edit, commit, `git push`.
 - Profile card: optional pronouns, ORCID link, empty links/email are hidden instead of rendered blank,
   accessible labels on icon links.
 - Education / experience entries no longer require a logo image (an icon is shown instead).
-- News dates show the month only.
-- Page `<meta>` description, Open Graph tags, canonical URL (when `url` is set) and an SVG favicon.
+- News is a single list with month and year beside each item.
+- Page `<meta>` description, Open Graph tags, canonical URL (when `url` is set), and a serif "NM" favicon (`assets/images/favicon*`, `apple-touch-icon.png`).
 - `Gemfile`: added stdlib gems so the site runs on Ruby 3.4+.
