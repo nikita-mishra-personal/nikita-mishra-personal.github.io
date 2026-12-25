@@ -20,7 +20,7 @@ Where sources differed, the most specific or most recent one was used (noted bel
 | F | [Molecules 26(8):2383](https://www.mdpi.com/1420-3049/26/8/2383) and [PMC10445270](https://pmc.ncbi.nlm.nih.gov/articles/PMC10445270/) (both CC BY 4.0) | Key-figure thumbnails: Figures 3 and 1 of the Molecules paper (Molecules entry and ACS Spring 2021 talk), Figure 1 of the review |
 | M | MD Anderson, [Magnetic Resonance Systems Lab](https://www.mdanderson.org/research/departments-labs-institutes/labs/magnetic-resonance-systems.html) | Link for the Bankson lab |
 
-| U | Pratyush Muthukumar (direct input, 24–25 Dec 2026) | Rice Teaching Assistant (Aug. 2026 –), PhD advisor (James Bankson), email address shown on the site (nom2@rice.edu), Google Scholar profile |
+| U | Pratyush Muthukumar (direct input, 24–25 Dec 2026) | Rice Teaching Assistant (Aug. 2026 –), PhD PI (James Bankson), email address shown on the site (nom2@rice.edu), Google Scholar profile |
 | P | MD Anderson Magnetic Resonance Systems Lab, [lab members page](https://www.mdanderson.org/research/departments-labs-institutes/labs/magnetic-resonance-systems/lab-members.html) | Portrait (current headshot) |
 
 ## Notes on specific items

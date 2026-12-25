@@ -61,7 +61,7 @@ short_bio: >-
 # reference them as /assets/images/logos/<file>. Without a logo, an icon is shown.
 education:
 - name: Rice University
-  dept: "Advisor: James Bankson"
+  dept: "PI: James Bankson"
   position: Ph.D. in Bioengineering
   date: Aug. 2026 &ndash; present
 - name: Baylor College of Medicine
