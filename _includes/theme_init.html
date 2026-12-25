@@ -1,11 +1,9 @@
-<!-- Dark mode: apply the saved (or system) theme before the page paints, to avoid a flash. -->
+<!-- Dark mode: the site opens in light mode; a visitor's choice from the navbar toggle is remembered.
+     Applied before the page paints, to avoid a flash. -->
 <script>
 (function () {
-    var theme = null;
-    try { theme = localStorage.getItem("theme"); } catch (e) {}
-    if (theme !== "light" && theme !== "dark") {
-        theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-    }
+    var theme = "light";
+    try { if (localStorage.getItem("theme") === "dark") theme = "dark"; } catch (e) {}
     document.documentElement.setAttribute("data-theme", theme);
 })();
 </script>
