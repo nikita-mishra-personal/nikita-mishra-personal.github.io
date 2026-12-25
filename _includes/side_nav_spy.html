@@ -1,0 +1,38 @@
+{%- comment -%}
+Highlights the side-menu link for the section in view (Publications years, Experience sections).
+Replaces Bootstrap's scrollspy, which never highlighted the last section when the page could not
+scroll far enough for it to reach the top. Usage: {% include side_nav_spy.html nav="#navbar-year" %}
+{%- endcomment -%}
+<script>
+(function () {
+    var nav = document.querySelector("{{ include.nav }}");
+    if (!nav) return;
+    var links = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+    var items = links.map(function (a) {
+        return { link: a, target: document.getElementById(a.getAttribute("href").slice(1)) };
+    }).filter(function (x) { return x.target; });
+    var lockUntil = 0;
+    function setActive(link) {
+        links.forEach(function (a) { a.classList.toggle("active", a === link); });
+    }
+    function onScroll() {
+        if (Date.now() < lockUntil || !items.length) return;
+        if (!items[0].target.offsetParent) return;           // section hidden (e.g. another page tab)
+        var y = window.scrollY + 120;
+        var current = items[0];
+        items.forEach(function (x) { if (x.target.getBoundingClientRect().top + window.scrollY <= y) current = x; });
+        var atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+        if (atBottom) current = items[items.length - 1];
+        setActive(current.link);
+    }
+    links.forEach(function (a) {
+        a.addEventListener("click", function () {
+            setActive(a);
+            lockUntil = Date.now() + 800;                    // keep the clicked item while the page jumps
+        });
+    });
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    onScroll();
+})();
+</script>

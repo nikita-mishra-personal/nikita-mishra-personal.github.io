@@ -3,8 +3,6 @@ layout: default
 title : Publications
 navbar_title: Publications
 description: Journal articles, book chapters, and conference abstracts by Nikita Mishra.
-body_attr: >-
-  data-spy="scroll" data-target="#navbar-year" data-offset="100"
 ---
 
 {% assign pubs_by_year = site.publications | sort: "date" | reverse | group_by_exp: "item", "item.date | date: '%Y'" %}
@@ -43,3 +41,5 @@ body_attr: >-
     </div>
 
 </div>
+
+{% include side_nav_spy.html nav="#navbar-year" %}

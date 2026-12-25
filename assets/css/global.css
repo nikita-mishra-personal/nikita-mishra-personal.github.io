@@ -423,3 +423,18 @@ html[data-theme="dark"] .btn-outline-accent:focus {
 .text-profile-bio p:last-child {
     margin-bottom: 0;
 }
+
+/* Section headings land below the fixed navbar when jumped to from a side menu. */
+h2[id] {
+    scroll-margin-top: 80px;
+}
+/* Side menus: active item uses the accent color */
+#navbar-year .nav-link.active,
+#navbar-cv .nav-link.active {
+    color: #ffffff;
+    background-color: var(--accent);
+}
+html[data-theme="dark"] #navbar-year .nav-link.active,
+html[data-theme="dark"] #navbar-cv .nav-link.active {
+    background-color: #24477f;
+}
