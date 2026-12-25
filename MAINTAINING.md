@@ -103,10 +103,9 @@ Overwrite `assets/images/photos/nikita-mishra.jpg` with a higher-resolution head
   2019 – 2022 for the Girls in STEM founder role and the I-AM-PRE-MED officer role.
 - `url` in `_config.yml` once the site has a public address.
 - The year of the Cal State LA Outstanding Oral Presentation Award (not stated in the source).
-- Real key figures for five publications. Molecules 2021 (Figure 3) and ACS Applied Bio Materials 2023 (Figure 1) show a figure
-  from the paper, and ISMRM 2026 shows the survival-curve figure from the work. The other five (Angiology 2026,
-  Springer 2022 chapter, ACS Spring 2021 abstract, two SSRFC 2023 posters) show original
-  topic illustrations drawn for this site (`assets/images/covers/*.svg`), because their figures are not
-  openly licensed or not public. Swap in Nikita's own figures when available (same `cover:` field).
+- Real key figures for three publications. Molecules 2021 (Figure 3), ACS Applied Bio Materials 2023
+  (Figure 1) and ISMRM 2026 (survival curves) show figures from the work. The other three (Angiology 2026,
+  Springer 2022 chapter, ACS Spring 2021 abstract) show original topic illustrations drawn for this site
+  (`assets/images/covers/*.svg`). Swap in Nikita's own figures when available (same `cover:` field).
 - The ISMRM 2027 submission listed on ORCID ("A simulation-based framework for quantifying kPL
   uncertainty for Hyperpolarized 13C MRI") can be added to `_publications/` once accepted.

@@ -8,7 +8,7 @@ Where sources differed, the most specific or most recent one was used (noted bel
 | # | Source | Used for |
 | --- | --- | --- |
 | L | LinkedIn profile, linkedin.com/in/nikita-mishra-08393a22a (viewed from a screen recording supplied on 24 Dec 2026) | Headline, all experience entries and dates, education and dates, volunteering, skills, languages, courses, publication list |
-| O | ORCID record [0000-0002-6478-2772](https://orcid.org/0000-0002-6478-2772) (public API) | Education dates (incl. Rice PhD 2026–), full list of works, poster co-authors |
+| O | ORCID record [0000-0002-6478-2772](https://orcid.org/0000-0002-6478-2772) (public API) | Education dates (incl. Rice PhD 2026–), full list of works |
 | C | [Crossref](https://www.crossref.org/) metadata for each DOI | Exact titles, author lists, venues, volume/issue/pages, publication dates |
 | N1 | Cal State LA Newsroom, "[Nikita Mishra](https://news.calstatela.edu/2022/05/20/nikita-mishra/)" (20 May 2022) | Early Entrance Program, *summa cum laude* (24 May 2022), minor, Dean's List, scholarships, CSU SRC first place, outstanding oral presentation award, ACS Spring 2021 invited talk, clubs and service, Sahaay Foundation, Girls in STEM nonprofit |
 | N2 | CSU, "[Bright Minds of the Future](https://www.newswise.com/articles/bright-minds-of-the-future)" (31 May 2022) | 36th Annual CSU Student Research Competition (29–30 Apr 2022), first place in Engineering & Computer Science |
@@ -40,8 +40,8 @@ Where sources differed, the most specific or most recent one was used (noted bel
 - **Journal name:** the 2023 review appeared in *ACS Applied Bio Materials* (the journal's official
   name; LinkedIn writes "ACS Applied Biomaterials").
 - **Thumbnails:** figures from the two CC BY papers (Molecules Fig. 3, review Fig. 1) are reused with credit (in the image tooltip). The ISMRM 2026
-  thumbnail is the survival-curve figure supplied by Pratyush on 25 Dec 2026. The other five thumbnails are
+  thumbnail is the survival-curve figure supplied by Pratyush on 25 Dec 2026. The other three thumbnails are
   original illustrations of each paper's topic made for this site; they do not reproduce data or
   figures from those papers.
-- **Omitted on purpose:** the ISMRM 2027 abstract marked "submitted, in review" on ORCID; personal
+- **Omitted on purpose:** two 2023 Society of Student Run Free Clinics posters listed on ORCID (removed at Pratyush's request); the ISMRM 2027 abstract marked "submitted, in review" on ORCID; personal
   details such as age;  LinkedIn location ("Stanford, California"), which predates the move to Houston.
