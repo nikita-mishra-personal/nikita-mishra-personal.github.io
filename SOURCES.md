@@ -16,7 +16,7 @@ Where sources differed, the most specific or most recent one was used (noted bel
 | CL | Forouzesh COMB Lab page, [neginf0.wixsite.com/neginf/lab](https://neginf0.wixsite.com/neginf/lab) | Lab name "Computational Molecular Biology Lab" |
 | I | ISMRM 2026 program, [session 504-04](https://echo.ismrm.org/program/ISMRM2026/at-a-glance/session/334) and [abstract page](https://echo.ismrm.org/abstracts/view/4bd2f823-d668-4d0e-aaaa-5c058df830e9) | ISMRM 2026 oral abstract: title, author list and spellings, Cape Town, 13 May 2026 |
 | G | Google Scholar profile (screenshot supplied on 24 Dec 2026) | Confirms the four indexed works and their venues |
-| F | [Molecules 26(8):2383](https://www.mdpi.com/1420-3049/26/8/2383) and [PMC10445270](https://pmc.ncbi.nlm.nih.gov/articles/PMC10445270/) (both CC BY 4.0) | Key-figure thumbnails: Figure 3 of the Molecules paper, Figure 1 of the review |
+| F | [Molecules 26(8):2383](https://www.mdpi.com/1420-3049/26/8/2383) and [PMC10445270](https://pmc.ncbi.nlm.nih.gov/articles/PMC10445270/) (both CC BY 4.0) | Key-figure thumbnails: Figures 3 and 1 of the Molecules paper (Molecules entry and ACS Spring 2021 talk), Figure 1 of the review |
 | M | MD Anderson, [Magnetic Resonance Systems Lab](https://www.mdanderson.org/research/departments-labs-institutes/labs/magnetic-resonance-systems.html) | Link for the Bankson lab |
 
 | U | Pratyush Muthukumar (direct input, 24–25 Dec 2026) | Rice PhD start (Aug. 2026), Rice Teaching Assistant (Aug. 2026 –), email address, Google Scholar profile, removal of "present" for Sahaay |
@@ -39,8 +39,8 @@ Where sources differed, the most specific or most recent one was used (noted bel
   the one Nikita lists on ORCID (10.1021/scimeetings.1c00663) is used.
 - **Journal name:** the 2023 review appeared in *ACS Applied Bio Materials* (the journal's official
   name; LinkedIn writes "ACS Applied Biomaterials").
-- **Thumbnails:** figures from the two CC BY papers (Molecules Fig. 3, review Fig. 1) are reused with credit (in the image tooltip). The ISMRM 2026
-  thumbnail is the survival-curve figure supplied by Pratyush on 25 Dec 2026. The other three thumbnails are
+- **Thumbnails:** figures from the two CC BY papers (Molecules Figs. 3 and 1, review Fig. 1) are reused with credit (in the image tooltip). The ISMRM 2026
+  thumbnail is the survival-curve figure supplied by Pratyush on 25 Dec 2026. The other two thumbnails are
   original illustrations of each paper's topic made for this site; they do not reproduce data or
   figures from those papers.
 - **Omitted on purpose:** two 2023 Society of Student Run Free Clinics posters listed on ORCID (removed at Pratyush's request); the ISMRM 2027 abstract marked "submitted, in review" on ORCID; personal
