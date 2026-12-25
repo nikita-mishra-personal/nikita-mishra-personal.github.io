@@ -35,26 +35,9 @@ short_bio_text_justify: false
 short_bio: >-
   <p>
     I am an MD/PhD student at <a href="https://www.bcm.edu/" target="_blank" rel="noopener">Baylor College of Medicine</a>
-    and <a href="https://www.rice.edu/" target="_blank" rel="noopener">Rice University</a>, where I am pursuing a PhD in Bioengineering.
-    I am a graduate student research assistant in the
-    <a href="https://www.mdanderson.org/research/departments-labs-institutes/labs/magnetic-resonance-systems.html" target="_blank" rel="noopener">Magnetic Resonance Systems Lab</a>
-    of Dr. James Bankson at The University of Texas MD Anderson Cancer Center, where I work on magnetic resonance
-    methods for metabolic monitoring with non-proton nuclei.
-  </p>
-  <p>
-    I earned my M.S. in Bioengineering at <a href="https://bioengineering.stanford.edu/" target="_blank" rel="noopener">Stanford University</a>.
-    There I used MR spectroscopy and dynamic contrast-enhanced (DCE) imaging at 11.7&nbsp;T to monitor glioblastoma in
-    Dr. Daniel Spielman's <a href="https://med.stanford.edu/spielmangroup.html" target="_blank" rel="noopener">lab</a>,
-    worked on whole-cell modeling and bacterial genetics in Dr. Markus Covert's <a href="https://www.covert.stanford.edu/" target="_blank" rel="noopener">lab</a>,
-    and, as an intern at Calico Life Sciences, monitored brain metabolites in aged mice with MR spectroscopy at 9.4&nbsp;T.
-  </p>
-  <p>
-    Before that, I entered California State University, Los Angeles through its Early Entrance Program and graduated
-    <i>summa cum laude</i> with a B.S. in Biochemistry and a minor in Bioinformatics &amp; Computational Biology.
-    For my honors thesis, I built a computational pipeline to study how viral mutations affect the binding free energy of
-    SARS-CoV-2 to the human ACE2 receptor in Dr. Negin Forouzesh's
-    <a href="https://neginf0.wixsite.com/neginf/lab" target="_blank" rel="noopener">Computational Molecular Biology Lab</a>.
-    I also studied metal&ndash;organic frameworks for drug and mRNA vaccine delivery in Dr. Yangyang Liu's group.
+    and <a href="https://www.rice.edu/" target="_blank" rel="noopener">Rice University</a>, working on magnetic resonance
+    methods for metabolic monitoring in Dr. James Bankson's lab at MD Anderson Cancer Center.
+    I previously earned an M.S. in Bioengineering from Stanford University and a B.S. in Biochemistry from Cal State LA.
   </p>
 
 # ---- Home-page card: Education ----------------------------------------------

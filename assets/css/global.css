@@ -404,3 +404,12 @@ html[data-theme="dark"] .btn-outline-accent:focus {
     flex: 1 1 auto;
     min-width: 0;
 }
+
+/* About Me: a little more breathing room */
+.text-profile-bio p {
+    line-height: 1.7;
+    margin-bottom: 0.9rem;
+}
+.text-profile-bio p:last-child {
+    margin-bottom: 0;
+}
