@@ -3,8 +3,9 @@ title:          "Computational characterizations of binding affinity in SARS-CoV
 date:           2022-04-30
 type:           Conference Presentation
 selected:       false
-cover:          /assets/images/covers/2022-csu-src-talk.jpg
-cover_alt:      "Slide from the recorded talk on SARS-CoV-2 binding to the human ACE2 receptor"
+cover:          /assets/images/covers/2022-csu-src-rbd-ace2-fig6.jpg
+cover_alt:      "SARS-CoV-2 spike receptor-binding domain (cyan) bound to the human ACE2 receptor (green)"
+cover_credit:   "Adapted from Figure 6 of Forouzesh &amp; Mishra, Molecules 2021, CC BY 4.0"
 pub_pre:        "First place, Engineering & Computer Science Division, "
 pub:            "36th Annual CSU Student Research Competition"
 pub_post:       ","
