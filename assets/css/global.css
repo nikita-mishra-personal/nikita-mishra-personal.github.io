@@ -412,8 +412,7 @@ html[data-theme="dark"] .btn-outline-accent:focus {
     min-width: 0;
 }
 .news-list .news-month {
-    flex: 0 0 auto;
-    padding-left: 1rem;   /* month sits top-right, level with the first line */
+    flex: 0 0 2.5rem;     /* month column between the year and the text */
 }
 
 /* About Me: a little more breathing room */

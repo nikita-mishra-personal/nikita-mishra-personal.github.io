@@ -1,5 +1,5 @@
 {%- comment -%}
-News list on the home page: grouped by year (left), month on the right of each item.
+News list on the home page: grouped by year; year, then month, then the item, left to right.
 Items come from _news/; how many are shown is set by `num_news` in _data/display.yml.
 {%- endcomment -%}
 {%- assign news_by_year = site.news | sort: "date" | reverse | slice: 0, include.limit | group_by_exp: "item", "item.date | date: '%Y'" -%}
@@ -12,8 +12,8 @@ Items come from _news/; how many are shown is set by `num_news` in _data/display
             <ul class="list-unstyled mb-0 news-items">
                 {%- for item in year.items %}
                 <li class="d-flex">
-                    <div class="news-text">{{ item.title }}</div>
                     <div class="news-month text-muted no-break"><i>{{ item.date | date: "%b" }}</i></div>
+                    <div class="news-text">{{ item.title }}</div>
                 </li>
                 {%- endfor %}
             </ul>
