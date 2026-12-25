@@ -1,4 +1,4 @@
-# Profile: name, links, bio, and the Education / Experience / Honors card on the home page.
+# Profile: name, links, bio, and the Education / Research Experience card on the home page.
 # Edit this file to update the home page. Restart is NOT needed for `_data/` changes
 # (the dev server picks them up automatically).
 #
@@ -95,24 +95,3 @@ experience:
   dept: "Metal&ndash;Organic Framework Lab (PI: Yangyang Liu)"
   position: Research Assistant
   date: Mar. 2020 &ndash; May 2022
-
-# ---- Home-page card: Honors & Awards (most recent first) --------------------
-awards:
-- name: First Place, Engineering &amp; Computer Science, 36th Annual CSU Student Research Competition
-  date: 2022
-- name: <i>Summa cum laude</i>, California State University, Los Angeles
-  date: 2022
-- name: Outstanding Oral Presentation Award, Cal State LA Student Symposium on Research, Scholarship, and Creative Activities
-  date: ""
-- name: Anthony J. Andreoli Endowed Scholarship, Cal State LA
-  date: ""
-- name: Edison Scholarship, Cal State LA
-  date: ""
-- name: Elliott Barton Scholarship, Cal State LA
-  date: ""
-- name: John B. Willis Scholarship, Cal State LA
-  date: ""
-- name: Scholarship from the Dermody Fund, Cal State LA
-  date: ""
-- name: Dean's List, California State University, Los Angeles
-  date: ""

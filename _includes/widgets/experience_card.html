@@ -1,5 +1,5 @@
 {%- comment -%}
-Home-page card with Education, Research Experience and Honors & Awards.
+Home-page card with Education and Research Experience (Honors & Awards are on the Experience page).
 Content comes from _data/profile.yml. `logo` is optional for each entry;
 when it is missing a small icon is shown instead.
 {%- endcomment -%}
@@ -60,24 +60,6 @@ when it is missing a small icon is shown instead.
                                 {% endfor %}
                             </ul>
                             <div class="small text-right"><a href="{{ '/experience' | relative_url }}">Full experience <i class="fas fa-arrow-right small"></i></a></div>
-                        </div>
-                    </div>
-                    {% endif %}
-
-                    {% if profile.awards %}
-                    <div class="col-lg-6">
-                        <div class="mx-2 my-1">
-                            <h2 class="h6">Honors &amp; Awards</h2>
-                            <ul class="list small pl-3 mb-1">
-                                {% for item in profile.awards %}
-                                <li>
-                                    <div class="d-flex">
-                                        <div>{{ item.name }}</div>
-                                        {% if item.date and item.date != "" %}<div class="ml-auto mt-auto pl-2 no-break"><em>{{ item.date }}</em></div>{% endif %}
-                                    </div>
-                                </li>
-                                {% endfor %}
-                            </ul>
                         </div>
                     </div>
                     {% endif %}

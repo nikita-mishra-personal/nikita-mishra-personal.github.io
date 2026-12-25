@@ -20,7 +20,7 @@ Where sources differed, the most specific or most recent one was used (noted bel
 | M | MD Anderson, [Magnetic Resonance Systems Lab](https://www.mdanderson.org/research/departments-labs-institutes/labs/magnetic-resonance-systems.html) | Link for the Bankson lab |
 
 | U | Pratyush Muthukumar (direct input, 24–25 Dec 2026) | Rice PhD start (Aug. 2026), Rice Teaching Assistant (Aug. 2026 –), email address, Google Scholar profile, removal of "present" for Sahaay |
-| P | Cal State LA press photo (2022), as republished by [India-West](https://indiawest.com/cal-state-la-singles-out-nikita-mishra-for-praise/) (1600 px original of the headshot on the Recht Lab page) | Portrait |
+| P | MD Anderson Magnetic Resonance Systems Lab, [lab members page](https://www.mdanderson.org/research/departments-labs-institutes/labs/magnetic-resonance-systems/lab-members.html) | Portrait (current headshot) |
 
 ## Notes on specific items
 

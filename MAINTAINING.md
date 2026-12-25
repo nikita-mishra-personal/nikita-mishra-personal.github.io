@@ -8,8 +8,8 @@ site current. Run `bundle exec jekyll serve` while editing and refresh the brows
 | I want to… | Edit |
 | --- | --- |
 | Change the bio, title line, links, or portrait | `_data/profile.yml` |
-| Add a degree, a research position, or an award on the home page | `_data/profile.yml` (`education`, `experience`, `awards`) |
-| Add a job, teaching role, volunteer role, skill, or language | `_data/cv.yml` |
+| Add a degree or a research position on the home page | `_data/profile.yml` (`education`, `experience`) |
+| Add an award, job, teaching role, volunteer role, skill, or language | `_data/cv.yml` |
 | Add a news item | new file in `_news/` |
 | Add a paper, abstract, or poster | new file in `_publications/<year>/` |
 | Bold a new spelling of Nikita's name, or link a co-author | `_data/authors.yml` |

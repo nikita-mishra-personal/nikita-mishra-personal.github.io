@@ -9,9 +9,9 @@ Pages:
 
 | URL | What it shows | Edit |
 | --- | --- | --- |
-| `/` | Portrait, links, About Me, Education / Research Experience / Honors, News, Selected Publications | `_data/profile.yml`, `_news/`, `_publications/` |
+| `/` | Portrait, links, About Me, Education / Research Experience, News, Selected Publications | `_data/profile.yml`, `_news/`, `_publications/` |
 | `/publications` | All publications grouped by year | `_publications/` |
-| `/experience` | Research, professional, teaching, service, volunteering, skills, languages | `_data/cv.yml` |
+| `/experience` | Research, honors & awards, professional, teaching, service, volunteering, skills, languages | `_data/cv.yml` |
 
 **How to update the content:** see [MAINTAINING.md](MAINTAINING.md).
 **Where each fact came from:** see [SOURCES.md](SOURCES.md).

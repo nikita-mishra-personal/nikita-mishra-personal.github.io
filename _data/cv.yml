@@ -43,6 +43,30 @@ sections:
     description: >-
       Explored metal&ndash;organic frameworks (MOFs) for biomedical applications, including drug delivery and mRNA protection.
 
+- title: Honors &amp; Awards
+  icon: fas fa-award
+  entries:
+  - role: First Place, Engineering &amp; Computer Science
+    org: 36th Annual CSU Student Research Competition
+    date: Apr. 2022
+  - role: <i>Summa cum laude</i>
+    org: California State University, Los Angeles
+    date: May 2022
+  - role: Outstanding Oral Presentation Award
+    org: Cal State LA Student Symposium on Research, Scholarship, and Creative Activities
+  - role: Anthony J. Andreoli Endowed Scholarship
+    org: California State University, Los Angeles
+  - role: Edison Scholarship
+    org: California State University, Los Angeles
+  - role: Elliott Barton Scholarship
+    org: California State University, Los Angeles
+  - role: John B. Willis Scholarship
+    org: California State University, Los Angeles
+  - role: Scholarship from the Dermody Fund
+    org: California State University, Los Angeles
+  - role: Dean's List
+    org: California State University, Los Angeles
+
 - title: Professional Experience
   icon: fas fa-briefcase
   entries:
