@@ -1,16 +1,23 @@
 {%- comment -%}
-News list on the home page: newest first, one row per item with its month and year on the left.
+News list on the home page: grouped by year (left), month on the right of each item.
 Items come from _news/; how many are shown is set by `num_news` in _data/display.yml.
 {%- endcomment -%}
-{%- assign news_items = site.news | sort: "date" | reverse | slice: 0, include.limit -%}
+{%- assign news_by_year = site.news | sort: "date" | reverse | slice: 0, include.limit | group_by_exp: "item", "item.date | date: '%Y'" -%}
 <div class="my-3 bg-white shadow-sm rounded-xl">
     <h6 class="p-3 mb-0 border-bottom border-gray"><i class="fas fa-rss"></i> News</h6>
-    <ul class="list-unstyled px-3 py-2 mb-0 small news-list">
-        {%- for item in news_items %}
-        <li class="d-flex py-2{% unless forloop.last %} border-bottom border-gray{% endunless %}">
-            <div class="news-date text-muted no-break">{{ item.date | date: "%b %Y" }}</div>
-            <div class="news-text">{{ item.title }}</div>
-        </li>
+    <div class="px-3 small news-list">
+        {%- for year in news_by_year %}
+        <div class="d-flex py-2{% unless forloop.first %} border-top border-gray{% endunless %}">
+            <div class="news-year text-muted">{{ year.name }}</div>
+            <ul class="list-unstyled mb-0 news-items">
+                {%- for item in year.items %}
+                <li class="d-flex">
+                    <div class="news-text">{{ item.title }}</div>
+                    <div class="news-month text-muted no-break"><i>{{ item.date | date: "%b" }}</i></div>
+                </li>
+                {%- endfor %}
+            </ul>
+        </div>
         {%- endfor %}
-    </ul>
+    </div>
 </div>
