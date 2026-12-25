@@ -4,7 +4,7 @@ date:           2023-08-10
 type:           Review
 selected:       true
 cover:          /assets/images/covers/2023-acs-abm-mof-review-fig1.jpg
-cover_credit:   "Figure 1 of the paper, reused under CC BY 4.0"
+cover_credit:   "Figure 1 from Mishra et al., ACS Applied Bio Materials 2023, CC BY 4.0"
 pub:            "ACS Applied Bio Materials"
 pub_post:       ", 6(8), 3052–3065,"
 pub_date:       "2023"

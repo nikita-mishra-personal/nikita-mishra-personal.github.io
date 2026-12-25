@@ -11,10 +11,6 @@ This page is generated entirely from _data/cv.yml. Edit that file, not this one.
 <div class="row">
     <div class="col-12 col-lg-10">
         <h1 class="h2 pt-4">Experience</h1>
-        <p class="text-muted mb-0">
-            Education and honors are on the <a href="{{ '/' | relative_url }}">home page</a>;
-            papers and presentations are on the <a href="{{ '/publications' | relative_url }}">publications page</a>.
-        </p>
 
         {% for section in site.data.cv.sections %}
         {% assign section_id = section.title | slugify %}

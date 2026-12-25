@@ -99,9 +99,8 @@ Overwrite `assets/images/photos/nikita-mishra.jpg` with a higher-resolution head
 
 ## Open items to fill in
 
-- `email` in `_data/profile.yml` (left blank on purpose; no current public address was found).
-- `gscholar` in `_data/profile.yml` (Google Scholar could not be verified automatically).
-- A higher-resolution portrait (the current one is a small lab-page headshot).
+- Confirm the assumed dates on the Experience page: Sahaay Foundation end (May 2022), and
+  2019 – 2022 for the Girls in STEM founder role and the I-AM-PRE-MED officer role.
 - `url` in `_config.yml` once the site has a public address.
 - The year of the Cal State LA Outstanding Oral Presentation Award (not stated in the source).
 - Real key figures for six publications. Only the two open-access papers (Molecules 2021,

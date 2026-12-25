@@ -3,7 +3,7 @@
     <div class="row no-gutters {% unless include.hide_bottom_border %}border-bottom{% endunless %} border-gray">
         {%- if item.cover %}
         <div class="col-md-3 mb-md-0 p-md-3">
-            <img data-src="{{ item.cover | relative_url }}" alt="{{ item.cover_alt | default: item.title }}" class="lazy w-100 rounded-sm pub-cover" src="{{ '/assets/images/empty_300x200.png' | relative_url }}">
+            <img data-src="{{ item.cover | relative_url }}" alt="{{ item.cover_alt | default: item.title }}"{% if item.cover_credit %} title="{{ item.cover_credit }}"{% endif %} class="lazy w-100 rounded-sm pub-cover" src="{{ '/assets/images/empty_300x200.png' | relative_url }}">
         </div>
         {%- endif %}
         <div class="{% if item.cover %}col-md-9 pl-md-0{% else %}col-12 pl-md-4{% endif %} p-3">
@@ -22,7 +22,6 @@
                 {% endif %}
                 {% endfor %}
             </p>
-            {% if item.cover_credit %}<p class="small text-muted mb-0 mt-1 cover-credit">Image: {{ item.cover_credit }}</p>{% endif %}
 
         </div>
     </div>
@@ -48,7 +47,6 @@
                     {% endif %}
                     {% endfor %}
                 </p>
-                {% if item.cover_credit %}<p class="small text-muted mb-0 mt-1 cover-credit">Image: {{ item.cover_credit }}</p>{% endif %}
             </div>
         </div>
     </div>

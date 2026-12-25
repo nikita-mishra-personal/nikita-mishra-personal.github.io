@@ -19,9 +19,17 @@ Where sources differed, the most specific or most recent one was used (noted bel
 | F | [Molecules 26(8):2383](https://www.mdpi.com/1420-3049/26/8/2383) and [PMC10445270](https://pmc.ncbi.nlm.nih.gov/articles/PMC10445270/) (both CC BY 4.0) | Key-figure thumbnails: Figure 1 of each paper |
 | M | MD Anderson, [Magnetic Resonance Systems Lab](https://www.mdanderson.org/research/departments-labs-institutes/labs/magnetic-resonance-systems.html) | Link for the Bankson lab |
 
+| U | Pratyush Muthukumar (direct input, 24–25 Dec 2026) | Rice PhD start (Aug. 2026), Rice Teaching Assistant (Aug. 2026 –), email address, Google Scholar profile, removal of "present" for Sahaay |
+| P | Cal State LA press photo (2022), as republished by [India-West](https://indiawest.com/cal-state-la-singles-out-nikita-mishra-for-praise/) (1600 px original of the headshot on the Recht Lab page) | Portrait |
+
 ## Notes on specific items
 
-- **Rice PhD start (2026):** from ORCID (2026–2030). LinkedIn lists the PhD without dates.
+- **Assumed dates (please confirm):** Sahaay Foundation shown as Apr. 2018 – May 2022 (LinkedIn says
+  "present", which is out of date; May 2022 is when she finished at Cal State LA). The Girls in STEM founder
+  role and the I-AM-PRE-MED President/Treasurer role are shown as 2019 – 2022 (her Cal State LA years);
+  no source gives exact dates.
+
+- **Rice PhD start (Aug. 2026):** month from Pratyush; year matches ORCID (2026–2030).
 - **ISMRM 2026 authors:** ORCID omits Phil M. Adamson and spells "Niven Narian"; the ISMRM program
   lists Adamson and spells "Niven Narain" (matching the cited reference). The ISMRM list is used.
 - **Springer chapter year:** Crossref and ORCID give 2012 for this chapter, which is a metadata error
@@ -35,5 +43,4 @@ Where sources differed, the most specific or most recent one was used (noted bel
   original illustrations of each paper's topic made for this site; they do not reproduce data or
   figures from those papers.
 - **Omitted on purpose:** the ISMRM 2027 abstract marked "submitted, in review" on ORCID; personal
-  details such as age; email (no current public address found); Google Scholar link (could not be
-  verified); LinkedIn location ("Stanford, California"), which predates the move to Houston.
+  details such as age;  LinkedIn location ("Stanford, California"), which predates the move to Houston.

@@ -48,6 +48,12 @@
 
                 <div class="row pt-2">
                     <div class="col text-center h4 mb-0">
+                        {% if profile.email and profile.email != "" %}
+                        <a class="px-1 no-break" href="mailto:{{ profile.email | encode_email }}" title="Email" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        {% endif %}
+
                         {% if profile.gscholar and profile.gscholar != "" %}
                         {%- if profile.gscholar contains 'scholar.google' -%}
                         {%- assign gscholar_url = profile.gscholar -%}

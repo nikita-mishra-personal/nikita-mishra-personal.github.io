@@ -64,6 +64,10 @@ sections:
 - title: Teaching &amp; University Roles
   icon: fas fa-chalkboard-teacher
   entries:
+  - role: Teaching Assistant
+    org: Rice University
+    location: Houston, TX
+    date: Aug. 2026 &ndash; present
   - role: Community Associate (part-time)
     org: Stanford University
     date: Sep. 2023 &ndash; Jun. 2024
@@ -84,15 +88,17 @@ sections:
     date: Jan. 2026 &ndash; present
   - role: Web Developer, Application Manager, Head of Outreach &amp; Design
     org: Sahaay Foundation
-    date: Apr. 2018 &ndash; present
+    date: Apr. 2018 &ndash; May 2022
     description: >-
-      Maintains the website in Hindi and English and communicates with applicants for funding for this nonprofit,
+      Maintained the website in Hindi and English and communicated with applicants for funding for this nonprofit,
       which provides education to children from low-income families.
   - role: Founder
     org: "Your World, Our Future: Girls in STEM"
+    date: 2019 &ndash; 2022
     description: A nonprofit that aims to help girls in STEM.
   - role: President and Treasurer
     org: I-AM-PRE-MED Club, California State University, Los Angeles
+    date: 2019 &ndash; 2022
   - role: Member and Certified Peer Health Educator
     org: Student Health Advisory Committee, California State University, Los Angeles
     date: Dec. 2020 &ndash; May 2022
