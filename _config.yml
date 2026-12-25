@@ -44,6 +44,8 @@ exclude:
   - vendor/
   - .bundle/
   - scripts/
+  - "Preview Site.command"
+  - _site_preview.zip
   # The blog is switched off for now. To turn it on, remove the next line,
   # add a post to `_posts/`, and add a "Blog" entry to `_data/navigation.yml`.
   - blog.html

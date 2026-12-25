@@ -16,7 +16,13 @@ Pages:
 **How to update the content:** see [MAINTAINING.md](MAINTAINING.md).
 **Where each fact came from:** see [SOURCES.md](SOURCES.md).
 
-## Run it locally
+## Preview it (quickest)
+
+Double-click **`Preview Site.command`** in Finder (or run `python3 scripts/preview.py`).
+It opens <http://localhost:4000> using the already-built copy in `_site/`. Needs only Python 3.
+macOS may ask the first time: right-click the file and choose **Open**.
+
+## Run it locally (live editing)
 
 Prerequisites (once): Ruby 3.x and Bundler. On a Mac with Homebrew:
 

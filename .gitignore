@@ -11,3 +11,4 @@ Gemfile.lock
 
 # Local tooling
 .ruby-version
+_site_preview.zip
