@@ -375,3 +375,22 @@ html[data-theme="dark"] .btn-outline-accent:hover,
 html[data-theme="dark"] .btn-outline-accent:focus {
     color: #121417;
 }
+
+/* Profile icon links: no hover underline (it extended past the icons). */
+.profile-icons a,
+.profile-icons a:hover,
+.profile-icons a:focus {
+    text-decoration: none;
+}
+.profile-icons a:hover {
+    opacity: 0.75;
+}
+
+/* Publication thumbnails on phones: show the whole figure, not too tall. */
+@media (max-width: 767.98px) {
+    .pub-item .pub-cover {
+        max-width: 480px;
+        display: block;
+        margin: 0 auto;
+    }
+}
