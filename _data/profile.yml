@@ -35,8 +35,8 @@ short_bio_text_justify: false
 short_bio: >-
   <p>
     I am an MD/PhD student at <a href="https://www.bcm.edu/" target="_blank" rel="noopener">Baylor College of Medicine</a>
-    and <a href="https://www.rice.edu/" target="_blank" rel="noopener">Rice University</a> (PhD in Bioengineering) and a
-    graduate student research assistant in Dr. James Bankson's
+    and <a href="https://www.rice.edu/" target="_blank" rel="noopener">Rice University</a>, pursuing my PhD in Bioengineering
+    with Dr. James Bankson in the
     <a href="https://www.mdanderson.org/research/departments-labs-institutes/labs/magnetic-resonance-systems.html" target="_blank" rel="noopener">Magnetic Resonance Systems Lab</a>
     at The University of Texas MD Anderson Cancer Center, where I work on magnetic resonance methods for metabolic
     monitoring with non-proton nuclei.
@@ -61,6 +61,7 @@ short_bio: >-
 # reference them as /assets/images/logos/<file>. Without a logo, an icon is shown.
 education:
 - name: Rice University
+  dept: "Advisor: James Bankson"
   position: Ph.D. in Bioengineering
   date: Aug. 2026 &ndash; present
 - name: Baylor College of Medicine
