@@ -3,7 +3,8 @@ title:          "MRI/MRS Measures of Therapeutic Response in an Aggressive Rat C
 date:           2026-05-13
 type:           Conference Abstract
 selected:       true
-cover:          /assets/images/covers/2026-ismrm-c6-glioma.svg
+cover:          /assets/images/covers/2026-ismrm-c6-glioma-survival.png
+cover_alt:      "Survival curves for the C6 rat glioma model: control versus three doses of the study agent"
 pub_pre:        "Oral presentation, "
 pub:            "2026 ISMRM-ISMRT Annual Meeting & Exhibition"
 pub_post:       ", Cape Town, South Africa,"

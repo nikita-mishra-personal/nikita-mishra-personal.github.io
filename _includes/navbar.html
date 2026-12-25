@@ -1,6 +1,10 @@
 <nav class="navbar navbar-expand-sm navbar-light fixed-top mb-5 shadow-sm">
     <div class="{% if page.container_class %}{{ page.container_class }}{% else %}container-lg{% endif %}">
-        <a class="navbar-brand"><strong>{{site.data.profile.navbar_name}}</strong></a>
+        <a class="navbar-brand" href="{{ '/' | relative_url }}"><strong>{{site.data.profile.navbar_name}}</strong></a>
+        <button id="theme-toggle" class="btn btn-link theme-toggle ml-auto ml-sm-2 order-sm-last" type="button"
+                aria-label="Switch to dark mode" title="Switch to dark mode" aria-pressed="false">
+            <i class="fas fa-moon" aria-hidden="true"></i>
+        </button>
         <button class="navbar-toggler" style="font-size: 1em; padding: 0.5em;" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
             <i class="fas fa-map"></i> Menu
         </button>
@@ -16,3 +20,34 @@
         </div>
     </div>
 </nav>
+<script>
+(function () {
+    var root = document.documentElement;
+    var button = document.getElementById("theme-toggle");
+    function render() {
+        var dark = root.getAttribute("data-theme") === "dark";
+        var label = dark ? "Switch to light mode" : "Switch to dark mode";
+        button.innerHTML = dark ? '<i class="fas fa-sun" aria-hidden="true"></i>' : '<i class="fas fa-moon" aria-hidden="true"></i>';
+        button.setAttribute("aria-label", label);
+        button.setAttribute("title", label);
+        button.setAttribute("aria-pressed", dark ? "true" : "false");
+    }
+    button.addEventListener("click", function () {
+        var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        root.setAttribute("data-theme", next);
+        try { localStorage.setItem("theme", next); } catch (e) {}
+        render();
+    });
+    // Follow the system setting until the visitor picks a theme themselves.
+    if (window.matchMedia) {
+        var mq = window.matchMedia("(prefers-color-scheme: dark)");
+        var onChange = function (e) {
+            var saved = null;
+            try { saved = localStorage.getItem("theme"); } catch (err) {}
+            if (saved !== "light" && saved !== "dark") { root.setAttribute("data-theme", e.matches ? "dark" : "light"); render(); }
+        };
+        if (mq.addEventListener) mq.addEventListener("change", onChange); else if (mq.addListener) mq.addListener(onChange);
+    }
+    render();
+})();
+</script>

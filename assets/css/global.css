@@ -186,3 +186,162 @@ div.lazy {
     border: 1px solid #edf0f3;
     background-color: #ffffff;
 }
+
+/* ---- Dark mode ------------------------------------------------------------
+   The theme is set on <html data-theme="light|dark"> by _includes/theme_init.html
+   and switched with the moon/sun button in the navbar (_includes/navbar.html). */
+.theme-toggle {
+    color: rgba(0, 0, 0, 0.55);
+    font-size: 1.05rem;
+    padding: 0.25rem 0.5rem;
+    line-height: 1;
+}
+.theme-toggle:hover,
+.theme-toggle:focus {
+    color: rgba(0, 0, 0, 0.85);
+    text-decoration: none;
+}
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+    --dm-bg: #121417;
+    --dm-surface: #1b1e23;
+    --dm-surface-2: #23272e;
+    --dm-border: #2e333b;
+    --dm-text: #e4e7eb;
+    --dm-muted: #9aa3ae;
+    --dm-link: #7ab7ff;
+    --dm-link-hover: #a8cfff;
+}
+html[data-theme="dark"] body,
+html[data-theme="dark"] .bg-light {
+    background-color: var(--dm-bg) !important;
+    color: var(--dm-text);
+}
+html[data-theme="dark"] .bg-white,
+html[data-theme="dark"] .card {
+    background-color: var(--dm-surface) !important;
+    color: var(--dm-text);
+}
+html[data-theme="dark"] h1, html[data-theme="dark"] h2, html[data-theme="dark"] h3,
+html[data-theme="dark"] h4, html[data-theme="dark"] h5, html[data-theme="dark"] h6,
+html[data-theme="dark"] .h1, html[data-theme="dark"] .h2, html[data-theme="dark"] .h3,
+html[data-theme="dark"] .h4, html[data-theme="dark"] .h5, html[data-theme="dark"] .h6,
+html[data-theme="dark"] .text-body {
+    color: var(--dm-text) !important;
+}
+html[data-theme="dark"] .text-muted {
+    color: var(--dm-muted) !important;
+}
+html[data-theme="dark"] a {
+    color: var(--dm-link);
+}
+html[data-theme="dark"] a:hover {
+    color: var(--dm-link-hover);
+}
+html[data-theme="dark"] a.text-body:hover {
+    color: var(--dm-link-hover) !important;
+}
+html[data-theme="dark"] .border-top,
+html[data-theme="dark"] .border-bottom,
+html[data-theme="dark"] .border-gray,
+html[data-theme="dark"] .border {
+    border-color: var(--dm-border) !important;
+}
+html[data-theme="dark"] .shadow-sm {
+    box-shadow: 0 0.125rem 0.35rem rgba(0, 0, 0, 0.45) !important;
+}
+html[data-theme="dark"] .navbar {
+    background-color: rgba(27, 30, 35, 0.75) !important;
+}
+html[data-theme="dark"] .navbar-light .navbar-brand,
+html[data-theme="dark"] .navbar-light .navbar-nav .active > .nav-link,
+html[data-theme="dark"] .navbar-light .navbar-nav .nav-link:hover {
+    color: var(--dm-text);
+}
+html[data-theme="dark"] .navbar-light .navbar-nav .nav-link {
+    color: var(--dm-muted);
+}
+html[data-theme="dark"] .navbar-light .navbar-toggler {
+    color: var(--dm-muted);
+    border-color: var(--dm-border);
+}
+html[data-theme="dark"] .theme-toggle {
+    color: var(--dm-muted);
+}
+html[data-theme="dark"] .theme-toggle:hover,
+html[data-theme="dark"] .theme-toggle:focus {
+    color: var(--dm-text);
+}
+html[data-theme="dark"] .nav-pills .nav-link.active {
+    background-color: #2f6fd1;
+    color: #ffffff;
+}
+html[data-theme="dark"] .badge-pub-type,
+html[data-theme="dark"] .badge-skill {
+    color: #d3d8de;
+    background-color: var(--dm-surface-2);
+    border-color: var(--dm-border);
+}
+html[data-theme="dark"] mark {
+    background-color: #4a4224;
+    color: var(--dm-text);
+}
+html[data-theme="dark"] .pub-cover {
+    border-color: var(--dm-border);
+}
+html[data-theme="dark"] .email-text {
+    color: var(--dm-link);
+}
+
+/* ---- Accent color: Rice Blue (#00205B) -------------------------------------
+   Change --accent / --accent-hover here to re-color every link and highlight. */
+:root {
+    --accent: #00205b;
+    --accent-hover: #1d4f91;
+}
+a,
+.btn-link {
+    color: var(--accent);
+}
+a:hover,
+.btn-link:hover {
+    color: var(--accent-hover);
+}
+.text-profile-bio a {
+    text-decoration: underline;
+    text-decoration-color: rgba(0, 32, 91, 0.35);
+    text-underline-offset: 2px;
+}
+.text-profile-bio a:hover {
+    text-decoration-color: var(--accent-hover);
+}
+.nav-pills .nav-link.active,
+.nav-pills .show > .nav-link {
+    background-color: var(--accent);
+}
+.theme-toggle,
+.theme-toggle:hover,
+.theme-toggle:focus {
+    color: var(--accent);
+}
+
+/* In dark mode the deep blue is unreadable, so use a light tint of the same blue. */
+html[data-theme="dark"] {
+    --accent: #9fb9e8;
+    --accent-hover: #c4d5f3;
+    --dm-link: #9fb9e8;
+    --dm-link-hover: #c4d5f3;
+}
+html[data-theme="dark"] .text-profile-bio a {
+    text-decoration-color: rgba(159, 185, 232, 0.4);
+}
+html[data-theme="dark"] .nav-pills .nav-link.active {
+    background-color: #24477f;
+    color: #ffffff;
+}
+html[data-theme="dark"] .theme-toggle,
+html[data-theme="dark"] .theme-toggle:hover,
+html[data-theme="dark"] .theme-toggle:focus {
+    color: var(--accent);
+}

@@ -39,7 +39,8 @@ Where sources differed, the most specific or most recent one was used (noted bel
   the one Nikita lists on ORCID (10.1021/scimeetings.1c00663) is used.
 - **Journal name:** the 2023 review appeared in *ACS Applied Bio Materials* (the journal's official
   name; LinkedIn writes "ACS Applied Biomaterials").
-- **Thumbnails:** Figure 1 of the two CC BY papers is reused with credit. The other six thumbnails are
+- **Thumbnails:** Figure 1 of the two CC BY papers is reused with credit (in the image tooltip). The ISMRM 2026
+  thumbnail is the survival-curve figure supplied by Pratyush on 25 Dec 2026. The other five thumbnails are
   original illustrations of each paper's topic made for this site; they do not reproduce data or
   figures from those papers.
 - **Omitted on purpose:** the ISMRM 2027 abstract marked "submitted, in review" on ORCID; personal
