@@ -43,14 +43,43 @@ bundle exec jekyll serve --livereload            # or simply: ./scripts/serve.sh
 Open <http://127.0.0.1:4000>. Changes to content files appear automatically; restart the
 server after editing `_config.yml`.
 
-## Deploy (not done yet)
+## Deploy (GitHub Pages + nikita-mishra.com, HTTPS)
 
-Nothing has been pushed anywhere. When ready:
+The repository is set up to deploy with GitHub Actions (`.github/workflows/pages.yml`):
+every push to `main` builds the site and publishes it. `_config.yml` already has
+`url: "https://nikita-mishra.com"`, and `CNAME` contains the domain.
 
-1. Create a GitHub repository named `<github-username>.github.io` and push this folder to it.
-2. In the repository settings, enable GitHub Pages (deploy from the `main` branch).
-3. In `_config.yml`, set `url` to the final address (e.g. `https://<github-username>.github.io`).
-   Keep `baseurl: ""` unless the site will live under a sub-path.
+One-time setup:
+
+1. **Verify the domain** (prevents domain takeover): GitHub profile Settings -> Pages -> Add a domain ->
+   `nikita-mishra.com`. Add the TXT record it shows (`_github-pages-challenge-nikita-mishra-personal`)
+   at the domain registrar, then click Verify.
+2. **Create the repository** `nikita-mishra-personal.github.io` (public, empty) and push this folder:
+   ```bash
+   git remote add origin https://github.com/nikita-mishra-personal/nikita-mishra-personal.github.io.git
+   git branch -M main
+   git push -u origin main
+   ```
+3. **Turn on Pages:** repository Settings -> Pages -> Build and deployment -> Source: **GitHub Actions**.
+   The first run appears under the Actions tab.
+4. **Custom domain:** same page -> Custom domain: `nikita-mishra.com` -> Save.
+5. **DNS at the registrar** (delete the registrar's default/parking records for `@` and `www` first):
+   | Type | Name | Value |
+   | --- | --- | --- |
+   | A | @ | 185.199.108.153 |
+   | A | @ | 185.199.109.153 |
+   | A | @ | 185.199.110.153 |
+   | A | @ | 185.199.111.153 |
+   | AAAA | @ | 2606:50c0:8000::153 |
+   | AAAA | @ | 2606:50c0:8001::153 |
+   | AAAA | @ | 2606:50c0:8002::153 |
+   | AAAA | @ | 2606:50c0:8003::153 |
+   | CNAME | www | nikita-mishra-personal.github.io |
+   Do not add a wildcard (`*`) record.
+6. **HTTPS:** once DNS has propagated, GitHub issues a Let's Encrypt certificate automatically.
+   Then tick **Enforce HTTPS** on the Pages settings page (can take up to 24 hours to become available).
+
+After that, updating the site is: edit, commit, `git push`.
 
 ## Changes from the template
 

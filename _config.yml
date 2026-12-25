@@ -17,7 +17,7 @@ description: >-
 # - Set `url` to the final address (no trailing slash) once you know it; it is used for
 #   canonical links and social-media previews.
 baseurl: ""
-url: ""
+url: "https://nikita-mishra.com"
 
 # Build settings
 markdown: kramdown
